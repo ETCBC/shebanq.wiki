@@ -1,5 +1,3 @@
-# Versions
-
 The [BHSA](https://github.com/ETCBC/bhsa) is available
 in several versions.
 Most of them are viewable in SHEBANQ.
@@ -14,6 +12,6 @@ It is safe to publish queries and annotations for these versions.
 There is one **continuous** version, `c`. 
 This version will change on a regular basis.
 
-This has implications for [publishing](SharePublish) your work.
+This has implications for [publishing](Share-Publish) your work.
 
 ![x](Shots/Versions.png)

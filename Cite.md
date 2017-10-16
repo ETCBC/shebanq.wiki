@@ -1,5 +1,3 @@
-# Cite
-
 Whenever you want to share things you see on SHEBANQ with others, use the
 Cite button in the lower right corner of the screen.
 

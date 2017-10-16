@@ -1,5 +1,3 @@
-# Words by Chapter
-
 When you are reading text by chapter,
 you can click any word and all its occurrences in that chapter
 will be highlighted.
@@ -9,4 +7,4 @@ If you have Show Words in the left sidebar enabled,
 you see a list
 of all highlighted words, from which you can navigate to more information about that word.
 
-![x](Shots/WordsByChapter.png)
+![x](Shots/Words-By-Chapter.png)

@@ -1,5 +1,3 @@
-# Lexicon
-
 There is a very basic lexicon.
 
 The lexicon is split into Hebrew and Aramaic.
@@ -13,6 +11,6 @@ In the lexicon, we show the entries in Hebrew with an English gloss.
 If you click the gloss, disambiguation marks
 will be added to the Hebrew entry.
 
-If you click the Hebrew entry, you will be taken to a [result list](WordsByResult) view of that word.  
+If you click the Hebrew entry, you will be taken to a [result list](Words-By-Result) view of that word.  
 
-![x](Shots/WordList.png)
+![x](Shots/Lexicon.png)

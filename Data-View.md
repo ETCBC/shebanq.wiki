@@ -1,5 +1,3 @@
-# Data View
-
 Text is just the surface of SHEBANQ.
 There is data below it.
 
@@ -12,5 +10,5 @@ in the legend.
 Clicking the verse number again restores the ordinary view
 of the verse.
 
-![x](Shots/DataView.png)
+![x](Shots/Data-View.png)
 

@@ -1,5 +1,3 @@
-# Queries
-
 This is your dashboard for queries.
 
 Queries are organized by user, then by project, then by 
@@ -20,10 +18,10 @@ add the list to your Feedly news reader.
 The quickest way to see your own queries is to enter your name in the
 Filter box and click on `all with children`.
 
-## Muting
+# Muting
 If you check the box left to a query, you *mute* the query.
-That means it will not show up in the [sidebar next to chapters](QueriesByChapter).
+That means it will not show up in the [sidebar next to chapters](Queries-By-Chapter).
 
-See [making queries](QueryMake) for the way you can add your own queries.
+See [making queries](Query-Make) for the way you can add your own queries.
 
 ![x](Shots/Queries.png)

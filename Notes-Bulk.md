@@ -1,22 +1,20 @@
-# Upload a note set
-
 You can upload big note sets in bulk.
 
-![x](Shots/NotesBulk.png)
+![x](Shots/Notes-Bulk.png)
 
 **Only if you are logged in and member of the bulk-uploader group**.
 
 Mail the [admin](mailto:shebanq@ancient-data.org) for a request to become member of that group.
 
-## Specifications
+# Specifications
 The notes you want to upload must be stored in a CSV file with the following specifications.
 
-### General
+## General
 The file size is at most 20 MB, its type must be recognized as `text/csv`.
 Give it the extension `.csv`.
 The file must be tab-separated, there can be no tabs or newlines inside fields.
 
-### Updating/deleting a bulk upload
+## Updating/deleting a bulk upload
 You can update and delete a bulk upload.
 This is the general rule:
 Before inserting the notes of a new bulk upload, the previous notes will be deleted.
@@ -44,23 +42,23 @@ Notes by other people will never be deleted by a bulk upload!
 But changing notes manually that you have bulk-uploaded yourself,
 does not prevent them from being deleted this way.
 
-### Column names
+## Column names
 The first line contains the name of the columns, exactly as follows:
 `version` `book` `chapter` `verse` `clause_atom` `is_shared` `is_published` `status` `keywords` `ntext`;
 every following line should have exactly the same number of fields.
 
-#### version
+### version
 One of the versions that is available in SHEBANQ, such as `4b` or `2017` or `c`.
 
-#### book chapter verse
+### book chapter verse
 * *book* should be one of the bible book names, according to the latin name of the book, you can
   find this on SHEBANQ by switching to latin booknames;
 * *chapter* should be a valid chapter number for the book in question;
 * *verse* should be a verse number not bigger than 200.
 
-#### clause atom
+### clause atom
 The clause atom acts as an anchor in the text to position the note.
-The clause atom numbers can be found in SHEBANQ in [data view](DataView).
+The clause atom numbers can be found in SHEBANQ in [data view](Data-View).
 In [text-fabric](https://github.com/Dans-labs/text-fabric/wiki) you have to
 use the `number` feature:
 
@@ -68,11 +66,11 @@ use the `number` feature:
 F.number.v(ca)
 ```
 
-#### is_shared and is_published
+### is_shared and is_published
 These fields indicate whether the note is shared/published (value `T`)
 or not (empty value).
 
-#### status
+### status
 The field should contain one of the following characters:
 * `o` info
 * `+` good
@@ -81,11 +79,11 @@ The field should contain one of the following characters:
 * `!` special
 * `*` note
 
-#### keywords
+### keywords
 A space sparated list of names/words/strings.
 At most 128 characters in total.
 Each of the keywords acts as a name for your set of nodes.
 
-#### ntext
+### ntext
 The actual text of the note; at most 512 characters.
 

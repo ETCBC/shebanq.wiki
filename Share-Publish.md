@@ -1,5 +1,3 @@
-# Share and Publish
-
 The things you create in SHEBANQ, queries and notes, you can share and publish.
 
 When you share, other people can see what you have shared, and link to it.
@@ -19,14 +17,14 @@ After that, you can publish your query for other versions as well, and
 you can update your description to explain why you use a different query instruction for
 a different version, for example.
 
-![x](Shots/SharePublish.png)
+![x](Shots/Share-Publish.png)
 
 There are a few more constraints on publishing a query.
 The query must have been executed, and the execution of the query must have taken place after
 the last modification of the query instruction.
 If that is not the case, you cannot publish your query.
 
-## Use the Cite button
+# Use the Cite button
 
 It is very tempting, if you want to share your results to somebody else, 
 to copy the url of SHEBANQ from your browser, and send it to somebody else.

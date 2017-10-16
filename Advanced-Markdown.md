@@ -1,5 +1,3 @@
-# Markdown: extras
-
 Besides the standard syntax of
 [Markdown](https://guides.github.com/features/mastering-markdown/#syntax)
 some special *link types*

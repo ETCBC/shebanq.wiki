@@ -1,6 +1,4 @@
-# Write a Note
-
-In wrtie notes, you have to be logged in.
+In order to write notes, you have to be logged in.
 
 Editing notes start by clicking the pencil next to the balloon.
 You can then edit existing notes of your own, and write new notes.
@@ -11,17 +9,17 @@ they will be used to identify the note as part of a set.
 You can also adapt the signal status of the note, by clicking on the sign at the
 left.
 
-![x1](Shots/NoteMake1.png)
+![x1](Shots/Note-Make1.png)
 
 You can then enter your text in the big middle space.
 [Markdown](https://guides.github.com/features/mastering-markdown/#syntax)
 is supported.
 You can also copy and paste Hebrew text from SHEBANQ here.
-See [advanced](AdvancedMarkdown) for some special effects that you have at your disposal
+See [advanced](Advanced-Markdown) for some special effects that you have at your disposal
 in SHEBANQ Markdown fields.
 
 When you are done, click the check mark.
 
-![x2](Shots/NoteMake2.png)
+![x2](Shots/Note-Make2.png)
 
 Observe how you have made a convenient, clickable cross reference.

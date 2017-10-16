@@ -1,5 +1,3 @@
-# Charts
-
 You can visualise result lists of words, queries and notes by means 
 of a clickable chart.
 
@@ -14,7 +12,7 @@ Every box is a block of 500 words. If you click on it, you go to that passage.
 
 The color of the box reflects the number of occurrences in that block.
 
-![x](Shots/ChartColors.png)
+![x](Shots/Chart-Colors.png)
 
 Use the tooltips to get detailed information about that block.
 
