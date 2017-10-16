@@ -1,4 +1,4 @@
-![shebanq](Images/shebanq_logo.png)
+![shebanq](Images/shebanq.png)
 
 This is the user manual for SHEBANQ.
 It is a minimalistic piece of information.
@@ -28,5 +28,3 @@ In SHEBANQ you can ...
 Use the right sidebar to navigate to a topic.
 
 # Happy shebanqing
-
-![etcbc](Images/etcbc.png)
