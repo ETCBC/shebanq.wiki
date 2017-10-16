@@ -33,6 +33,6 @@
 * [CSV export](Csv)
 
 #### Share and Publish
-* [Sharing vs Publishing](SharePublish)
+* [Share and Publish](SharePublish)
 * [Cite options](Cite)
 
