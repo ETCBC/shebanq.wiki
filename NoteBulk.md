@@ -2,7 +2,7 @@
 
 You can upload big note sets in bulk.
 
-![x](Shots/NoteBulk.png)
+![x](Shots/NotesBulk.png)
 
 **Only if you are logged in and member of the bulk-uploader group**.
 
