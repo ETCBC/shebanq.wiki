@@ -36,3 +36,6 @@
 * [Share and Publish](SharePublish)
 * [Cite options](Cite)
 
+#### Advanced
+* [Markdown](AdvancedM<arkdown)
+
