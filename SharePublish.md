@@ -19,6 +19,8 @@ After that, you can publish your query for other versions as well, and
 you can update your description to explain why you use a different query instruction for
 a different version, for example.
 
+![x](Shots/SharePublish.png)
+
 There are a few more constraints on publishing a query.
 The query must have been executed, and the execution of the query must have taken place after
 the last modification of the query instruction.
@@ -32,6 +34,4 @@ to copy the url of SHEBANQ from your browser, and send it to somebody else.
 **This will almost never work!**
 
 See [cite](Cite) to obtain urls that do work.
-
-![x](Shots/SharePublish.png)
 

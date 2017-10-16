@@ -37,5 +37,5 @@
 * [Cite options](Cite)
 
 #### Advanced
-* [Markdown](AdvancedM<arkdown)
+* [Markdown](AdvancedMarkdown)
 
