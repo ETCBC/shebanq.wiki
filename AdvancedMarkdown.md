@@ -22,6 +22,3 @@ feature     | [part of speech](feature:sp)
 tool        | [xref](tool=parallel)
 tool result | [Gen 5 vs 9](tool:parallel/files/chapters/Genesis_5_vs_Genesis_9.html)
 
-![x](Shots/AdvancedMarkdown.png)
-
-
