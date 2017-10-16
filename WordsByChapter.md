@@ -9,4 +9,4 @@ If you have Show Words in the left sidebar enabled,
 you see a list
 of all highlighted words, from which you can navigate to more information about that word.
 
-![x](WordsByChapter.png)
+![x](Shots/WordsByChapter.png)
