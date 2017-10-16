@@ -9,8 +9,6 @@
 
 ### Help
 
-* [Tutorial by Olver Glanz](Documents/Glanz_shebanq_tut.pdf)
-
 #### Text
 * [By chapter](Text-By-Chapter)
 * [By results](Text-By-Result)

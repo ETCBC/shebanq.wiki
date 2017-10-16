@@ -17,6 +17,4 @@ image       | [bol](image https://shebanq.ancient-data.org/static/images/BibleOL
 external    | [story](http://arxiv.org/abs/1501.01866)
 internal    | [aramaic](shebanq:?id=515&page=1&version=4&mr=r&qw=q&tp=txt_tb1)
 feature     | [part of speech](feature:sp)
-tool        | [xref](tool=parallel)
-tool result | [Gen 5 vs 9](tool:parallel/files/chapters/Genesis_5_vs_Genesis_9.html)
 

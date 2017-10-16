@@ -24,7 +24,12 @@ In SHEBANQ you can ...
 * [export](Csv-Export)
   result lists as csv files.
 
-# See the sidebar
 Use the right sidebar to navigate to a topic.
+
+# What you can do outside SHEBANQ
+You can add your own study and connect the results to SHEBANQ.
+See an [overview of tools](Tools-Overview).
+
+# See the sidebar
 
 # Happy shebanqing
