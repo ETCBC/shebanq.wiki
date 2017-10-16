@@ -2,14 +2,14 @@
 
 ### Reference
 
-* [Transcription table](Documents/BHSA-transcription/pdf)
+* [Transcription table](Documents/BHSA-transcription.pdf)
 * [MQL quick start](Documents/MQL-QuickRef.pdf)
 * [MQL Query Guide](Documents/MQL-Query-Guide.pdf)
 * [MQL for Programmers](Documents/MQL-Programmers-Guide.pdf)
 
 ### Help
 
-* [Tutorial by Olver Glanz](Glanz_shebanq_tut.pdf)
+* [Tutorial by Olver Glanz](Documents/Glanz_shebanq_tut.pdf)
 
 #### Text
 * [By chapter](Text-By-Chapter)
