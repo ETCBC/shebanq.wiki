@@ -8,7 +8,7 @@ of a clickable chart.
 Once you have navigated to a single query, word, or note set in the right side bar,
 you can click the icon for a chart.
 
-![x](Shots/Charts.png)
+![x](Shots/Charts2.png)
 
 Every box is a block of 500 words. If you click on it, you go to that passage.
 
