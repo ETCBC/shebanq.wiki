@@ -1,5 +1,3 @@
-<a name="top">
-
 ![shebanq](Images/shebanq_logo.png)
 
 # SHEBANQ Help
