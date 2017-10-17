@@ -2,7 +2,7 @@
 
 ### Reference
 
-* [![bhsa](Images/etcbc-round-small.png) BHSA Feature docs](https://etcbc.github.io/bhsa/) -
+[![bhsa](Images/etcbc-round-xsmall.png) BHSA Feature docs](https://etcbc.github.io/bhsa/)
 * [Transcription table](Documents/BHSA-transcription.pdf)
 * [MQL quick start](Documents/MQL-QuickRef.pdf)
 * [MQL Query Guide](Documents/MQL-Query-Guide.pdf)
