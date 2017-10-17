@@ -1,5 +1,5 @@
-This is a collection of tools based on the ETCBC database.
-They sit in their own repository, mostly, complete with documentation and data.
+This is a collection of tools based on the ETCBC database,
+made within and without the ETCBC.
 
 # Verbal System in Poetry
 Gino Kalkman: Verbal Forms in Biblical Hebrew Poetry: Poetical Freedom or Linguistic System? (Ph.D. thesis 2015).
