@@ -1,10 +1,8 @@
 ![shebanq](Images/shebanq.png)
 
-This is the user manual for SHEBANQ.
-It is a minimalistic piece of information.
-
-**We rely on your curiosity and urge to click on everything
-clickable and non-clickable to see what happens**. 
+All about SHEBANQ: 
+* [Team](Team)
+* [Sources](Sources)
 
 # What you can do with SHEBANQ
 In SHEBANQ you can ...
@@ -24,12 +22,14 @@ In SHEBANQ you can ...
 * [export](Csv-Export)
   result lists as csv files.
 
-Use the right sidebar to navigate to a topic.
-
 # What you can do outside SHEBANQ
 You can add your own study and connect the results to SHEBANQ.
-See an [overview of tools](Tools-Overview).
+See an [overview of tools](http://etcbc.nl/tools/).
 
-# See the sidebar
+# All help topics
+See the sidebar for all help topics.
+
+**We rely on your curiosity and urge to click on everything
+clickable and non-clickable to see what happens**. 
 
 # Happy shebanqing
