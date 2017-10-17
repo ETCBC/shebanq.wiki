@@ -50,7 +50,7 @@
 * [Markdown](Advanced-Markdown)
 
 ### History
-  [Laboratory-Sharing-Experiences](https://arxiv.org/abs/1501.01866)
-  [Source materials](Sources)
-  [Changes](Changes)
+* [Laboratory-Sharing-Experiences](https://arxiv.org/abs/1501.01866)
+* [Source materials](Sources)
+* [Changes](Changes)
 * [QDF format](Documents/qdf1.33-2014-03-26.pdf)
