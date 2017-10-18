@@ -87,7 +87,7 @@ by Oliver Glanz, Reinoud Oosting, and Martijn Naaijer.
 If you want to *cite* your shared query or note set in a publication,
 you can also *publish* it.
 
-On publishing, your query and its results on a particular version om the database will be frozen, so that
+On publishing, your query and its results on a particular version of the database will be frozen, so that
 others will see exactly the same results later on.
 
 When newer versions of the database arrive in SHEBANQ, you can run the same query on the new data.

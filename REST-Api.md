@@ -91,7 +91,7 @@ param | value
 `chapter` | chapter number
 `verse`   | verse number
 `mr`      | should be `m`, no choice here;
-`tr`      | either `hb` (hebrew text) or `ph` (phonetic text)
+`tr`      | either `hb` (Hebrew text) or `ph` (phonetic text)
 `tp`      | `txt_p` (plain text) or `txt_tb1` (notes view) or `txt_tb2 (syntax view)` or `txt_tb3` (abstract view)
 `nget`    | only relevant if **tp**=`txt_tb1` (notes view). If **nget**=`v`, all notes will be prefetched and shown. If it is `x`, nodes will not be fetched initially, but the user can fetch them later as needed.
     
@@ -106,14 +106,14 @@ Parameters:
 param | value
 ---|---
 `version` | version of the ETCBC data (`4`, `4b`, ...)
-`c_w`*id* | where *id* is the id of the lexeme in question (see below). The value should be a color, such as `spring`. See the color pickers in SHEBANQ for the available colors. 
+`c_w`*id* | where *id* is the id of the lexeme in question (see below). The value should be a colour, such as `spring`. See the colour pickers in SHEBANQ for the available colours. 
 `mr`      | should be `m`, no choice here;
 `wget`    | should be `v`, no choice here;
 `wactive` | should be `hlcustom`, no choice here;
 `book`    | name of the bible book, spelled exactly as in SHEBANQ
 `chapter` | chapter number
 `verse`   | verse number
-`tr`      | either `hb` (hebrew text) or `ph` (phonetic text)
+`tr`      | either `hb` (Hebrew text) or `ph` (phonetic text)
 `tp`      | `txt_p` (plain text) or `txt_tb1` (notes view) or `txt_tb2 (synatx view)` or `txt_tb3` (abstract view)
 `nget`    | only relevant if **tp**=`txt_tb1` (notes view). If **nget**=`v`, all notes will be prefetched and shown.  If it is `x`, nodes will not be fetched initially, but the user can fetch them later as needed.
 
@@ -125,7 +125,7 @@ You can also transform the lexeme to get the `id` by applying the following rule
   * `2` for Aramaic words;
 * *translit* is the ETCBC transliteration of the lexeme,
   including disambiguation marks, with the following transformations:
-  * the `>` is an alef, replace it by `A`
+  * the `>` is an aleph, replace it by `A`
   * the `<` is an ayin, replace it by `O`
   * the `/` denotes a noun, replace it by `n`
   * the `[` denotes a verb, replace it by `v`
@@ -139,7 +139,7 @@ take care of this. These methods call `text()` with suitable parameters.
 
 # Contact
 
-Interested in integrating data from shebanq in your application or website but seeing no verb that suits you?
+Interested in integrating data from SHEBANQ in your application or website but seeing no verb that suits you?
 Having issues?
 Please contact me, I'm willing to extend the API or to have a look.
 
