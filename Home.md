@@ -72,7 +72,7 @@ Precise, concise documentation is at your
 
 Once you are logged in, you can enter manual notes right away.
 Go to
-[notes view](https://shebanq.ancient-data.org/hebrew/hebrew/text?nget=v&chapter=1&book=Genesis&tp=txt_tb1&version=4&mr=m).
+[notes view](https://shebanq.ancient-data.org/hebrew/text?nget=v&chapter=1&book=Genesis&tp=txt_tb1&version=4&mr=m).
 
 ## Advanced: share and publish your queries and notes
 You can share publish your queries and notes, so that they show up
