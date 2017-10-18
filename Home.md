@@ -57,7 +57,7 @@ and verse labels in the text material.
 
 Another way of navigating is by means of the cross-references between similar passages, which are shown as the note
 set
-[crossref](https://shebanq.ancient-data.org/hebrew/note&version=4b&id=Mnxjcm9zc3JlZg__&tp=txt_tb1&nget=v).
+[crossref](https://shebanq.ancient-data.org/hebrew/note?version=4b&id=Mnxjcm9zc3JlZg__&tp=txt_tb1&nget=v).
 
 The data that underlies the text can be viewed by pressing the *data* button.
 
