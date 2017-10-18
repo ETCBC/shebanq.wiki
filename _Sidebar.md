@@ -1,4 +1,4 @@
-[Docs Home](Home)
+[Wiki Home](Home)
 
 ### Reference
 

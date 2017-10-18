@@ -14,7 +14,7 @@ which contains the logic to synthesize trees from the data
 as it lies encoded in an EMDROS database and has been translated to LAF.
 `etcbc.trees` can also work for other data, such as the CALAP database of parts of the Syriac Peshitta.
 This
-[notebook](http://nbviewer.jupyter.org/github/etcbc/bhsa/blob/master/programs/trees.ipynb)
+[notebook](http://nbviewer.jupyter.org/github/etcbc/bhsa/blob/master/programs/trees_legacy.ipynb)
 generates a tree for each sentence in the Hebrew Bible.
 
 The results
