@@ -14,4 +14,8 @@ This version will change on a regular basis.
 
 This has implications for [publishing](Share-Publish) your work.
 
+If you want to consult the feature documentation of the currently selected version,
+click on the word [bhsa](https://etcbc.github.io/bhsa/) on the left of the
+version indicators.
+
 ![x](Shots/Versions.png)
