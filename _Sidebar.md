@@ -7,6 +7,7 @@
 * [MQL quick start](Documents/MQL-QuickRef.pdf)
 * [MQL Query Guide](Documents/MQL-Query-Guide.pdf)
 * [MQL for Programmers](Documents/MQL-Programmers-Guide.pdf)
+* [REST API](REST-Api)
 
 ### Help
 

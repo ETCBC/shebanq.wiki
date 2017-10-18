@@ -1,7 +1,7 @@
 When you are reading text by chapter,
 you can click any word and all its occurrences in that chapter
 will be highlighted.
-Clicking again undos the highlight.
+Clicking again undoes the highlight.
 
 If you have Show Words in the left sidebar enabled,
 you see a list

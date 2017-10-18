@@ -27,9 +27,9 @@ If that is not the case, you cannot publish your query.
 # Use the Cite button
 
 It is very tempting, if you want to share your results to somebody else, 
-to copy the url of SHEBANQ from your browser, and send it to somebody else.
+to copy the URL of SHEBANQ from your browser, and send it to somebody else.
 
 **This will almost never work!**
 
-See [cite](Cite) to obtain urls that do work.
+See [cite](Cite) to obtain URLs that do work.
 

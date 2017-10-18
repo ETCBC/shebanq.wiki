@@ -52,7 +52,7 @@ One of the versions that is available in SHEBANQ, such as `4b` or `2017` or `c`.
 
 ### book chapter verse
 * *book* should be one of the bible book names, according to the latin name of the book, you can
-  find this on SHEBANQ by switching to latin booknames;
+  find this on SHEBANQ by switching to latin book names;
 * *chapter* should be a valid chapter number for the book in question;
 * *verse* should be a verse number not bigger than 200.
 
@@ -80,7 +80,7 @@ The field should contain one of the following characters:
 * `*` note
 
 ### keywords
-A space sparated list of names/words/strings.
+A space-separated list of names/words/strings.
 At most 128 characters in total.
 Each of the keywords acts as a name for your set of nodes.
 

@@ -23,7 +23,7 @@ The database is in continuous development since 40 years.
 
 The data is provided in several versions and formats.
 In this repo we have the following versions:
-* **c** - contiuous version, to be updated regularly from 2017 onwards
+* **c** - continuous version, to be updated regularly from 2017 onwards
 * **2017** - 2017
 * **2016** - 2016 (not in SHEBANQ, also known as 4c)
 * **4b** - 2015
@@ -56,7 +56,7 @@ to GitHub repositories and from there to SHEBANQ.
 ## [SHEBANQ](https://github.com/etcbc/shebanq)
 This is the code that drives the SHEBANQ website.
 It is based on [web2py](http://web2py.com),
-whose [code](https://github.com/web2py) is also on Github.
+whose [code](https://github.com/web2py) is also on GitHub.
 
 # License and Re-use
 
@@ -115,7 +115,7 @@ and the Netherlands Organization for Scientific Research
 
 DANS and the ETCBC, partnered with the German Bible Society
 [DBG](https://www.dbg.de/en)
-and the Nederlands Bible Society,
+and the Netherlands Bible Society,
 [NBG](https://www.bijbelgenootschap.nl) contribute to the sustained availability
 of the texts and data in SHEBANQ.
 

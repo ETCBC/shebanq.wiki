@@ -8,6 +8,8 @@ not in its contents or query code).
 
 You can expand the levels of organization, project and user in one go.
 
+![x](Shots/Queries.png)
+
 A couple of things to note:
 
 Top left you see an overview of recent executions of shared queries.
@@ -23,5 +25,3 @@ If you check the box left to a query, you *mute* the query.
 That means it will not show up in the [sidebar next to chapters](Queries-By-Chapter).
 
 See [making queries](Query-Make) for the way you can add your own queries.
-
-![x](Shots/Queries.png)

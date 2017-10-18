@@ -8,7 +8,7 @@ of the query.
 # Versions
 Queries have a description and other metadata which is not tied to a specific version.
 
-However, you may use different query instructions for different versions, which you can execute indepently.
+However, you may use different query instructions for different versions, which you can execute independently.
 You see the version dependent information in the left sidebar.
 When you switch versions (by clicking on the version name), the main view also switches version,
 so that you always see the results in the version for which the query has been defined.

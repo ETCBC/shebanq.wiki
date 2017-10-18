@@ -6,7 +6,7 @@ You can expand/collapse additional information about these queries, and you
 can also navigate to their [result list](Queries-By-Result),
 by clicking on the author's name.
 
-You can choose the color of highlighting per query, in case you want to contrast several
+You can choose the colour of highlighting per query, in case you want to contrast several
 queries with each other.
 
 ![x](Shots/Queries-By-Chapter.png)

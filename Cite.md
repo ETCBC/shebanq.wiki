@@ -1,15 +1,15 @@
 Whenever you want to share things you see on SHEBANQ with others, use the
 Cite button in the lower right corner of the screen.
 
-Depending on where you are, it will give you options to choose a url.
+Depending on where you are, it will give you options to choose a URL.
 
-E.g. a shared qyuery url, a published query-version url, a page contents url, or a page view url.
+E.g. a shared query URL, a published query-version URL, a page contents URL, or a page view URL.
 
 ![x](Shots/Cite1.png)
 
-The difference between the last two is, that the page view contains your customized view settings: the colors,
+The difference between the last two is, that the page view contains your customized view settings: the colours,
 the display mode, etc. 
-Use that url if you want to share the look and feel of a page.
+Use that URL if you want to share the look and feel of a page.
 
 The page contents merely points to a version and passage or result list as content.
 When another person clicks on that link, (s)he will see the same content, but still
@@ -21,7 +21,7 @@ The results will vary in quality and usability, depending on the application int
 
 ![x](Shots/Cite2.png)
 
-Once you have made up your mind which url you want, you get a box with the url selected.
+Once you have made up your mind which URL you want, you get a box with the URL selected.
 The only things you have to do is:
 * press Control/Command-C
 * go to an other application

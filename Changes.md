@@ -1,4 +1,4 @@
-**After an update it might be necessary to delete browser data for shebanq
+**After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
 # 2017-10-14
@@ -10,7 +10,7 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 
 # 2017-10-12
 * Version 2017 and c added to SHEBANQ
-  See [BHSA github repo](https://etcbc.github.io/bhsa/features/hebrew/2017/0_home.html)
+  See [BHSA GitHub repo](https://ETCBC.GitHub.io/bhsa/features/hebrew/2017/0_home.html)
 * Bulk uploading notes
   Users that are allowed to bulk-upload notes, can also update/delete those notes.
   Bulk uploaded notes receive a hidden field by the system, by which they can be selected
@@ -26,8 +26,8 @@ or to refresh your browser after having loaded the SHEBANQ site!**
   In particular the link to Eliran Wong's Biblebento.
 
 # 2017-01-11
-*  Data export (csv)
-  With the data export button you can export results/occurrences as csv, with fields as you have selected in the legend.
+*  Data export (CSV)
+  With the data export button you can export results/occurrences as CSV, with fields as you have selected in the legend.
   But your selection was not honoured immediately, only after a refresh.
   That has been fixed.
 
@@ -41,7 +41,7 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 
   The **etcbc4c** data is not (yet) available in SHEBANQ, 
   only in 
-  [Text-Fabric](https://github.com/Dans-labs/text-fabric/wiki) format,
+  [Text-Fabric](https://GitHub.com/Dans-labs/text-fabric/wiki) format,
   the successor of LAF-Fabric.
   LAF-Fabric stays around in order to run legacy notebooks.
   It is recommended to use **Text-Fabric** for new work.
@@ -54,13 +54,13 @@ or to refresh your browser after having loaded the SHEBANQ site!**
   Both are fixed now.
 * Metadata
   CLARIN metadata (CMDI) for SHEBANQ has been updated. It is now stored
-  `static/docs/cmdi/shebanq.cmdi.xml`
+  `static/docs/cmdi/SHEBANQ.cmdi.xml`
   and some extra information has been entered in a
-  `static/docs/cmdi/shebanq.pdf`
+  `static/docs/cmdi/SHEBANQ.pdf`
   as well.
 
 # 2016-05-26
-* PLain text notebook
+* Plain text notebook
   The plain notebook in the SHEBANQ tools collection shows a new way to output a plain text of the Hebrew Bible:
   lexemes only.
   This corresponds to new methods in LAF-Fabric. See the
@@ -87,9 +87,9 @@ or to refresh your browser after having loaded the SHEBANQ site!**
   You can include images in your query descriptions and in your note texts.
 
   Example of an annotation: a
-  [mural on a synagogue of Isaiah 56:7](https://shebanq.ancient-data.org/hebrew/text?book=Jesaia&chapter=56&verse=7&version=4b&mr=m&qw=q&tp=txt_tb1&tr=hb&wget=v&qget=v&nget=v)
+  [mural on a synagogue of Isaiah 56:7](https://SHEBANQ.ancient-data.org/hebrew/text?book=Jesaia&chapter=56&verse=7&version=4b&mr=m&qw=q&tp=txt_tb1&tr=hb&wget=v&qget=v&nget=v)
   and a query:
-  [he-she mismatches](https://shebanq.ancient-data.org/hebrew/query?version=4b&id=915).
+  [he-she mismatches](https://SHEBANQ.ancient-data.org/hebrew/query?version=4b&id=915).
 
   This is a great opportunity to add visual material to your work. 
   Especially now that your shared queries go into news feeds,
@@ -101,13 +101,13 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 
   [caption](image http://url_of_image.org)
 
-  and then the image pointed to will be shown in your description or in your note.
+  The image pointed to will be shown in your description or in your note.
   Remember that you can use the markdown language to make your texts prettier. In general, you add links by
 
   [link text](http://link.address.org)
 
 * Based on this syntax, SHEBANQ offers
-  you some extensions to easily refer to other things on shebanq,
+  you some extensions to easily refer to other things on SHEBANQ,
   such as images, chapters, verses, queries, words, features and tools.
 
   See the
@@ -117,8 +117,8 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 * **N.B. links tend to break!** Take care to choose reliable, persistent links for your images.
   Even so, do not count on them to be always available.
 
-* **Hint: Use Github to store images.** You can make a github repository yourself,
-  or you can participate in an ETCBC github repo.
+* **Hint: Use Github to store images.** You can make a GitHub repository yourself,
+  or you can participate in an ETCBC GitHub repo.
 
 # 2016-02-09
 * Latest queries
@@ -138,7 +138,7 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 * R and Pandas exports
   The complete data has been exported as a tab-delimited text file, ready to be imported in R and Pandas.
   These imports have been done, and saved in compact files, native to R and Pandas, respectively.
-  These native files ara available on github.
+  These native files are available on GitHub.
 
 # 2016-01-27
 * New data features
@@ -170,11 +170,11 @@ or to refresh your browser after having loaded the SHEBANQ site!**
   KNAW (Royal Netherlands Academy of Arts and Sciences.
   We keep the original server as a development server.
   Due to latency in the DNS system
-  (the system that maps the name 'shebanq.ancient-data.org' to a specific server),
+  (the system that maps the name `SHEBANQ.ancient-data.org` to a specific server),
   it might be the case that you end up at the development server.
 
-  You can recognize the development server: the navigation bar is colored, like this paragraph, and the name of the
-  server appears between the shebanq icon and the word SHEBANQ.
+  You can recognize the development server: the navigation bar is coloured, like this paragraph, and the name of the
+  server appears between the SHEBANQ icon and the word SHEBANQ.
 
   If you find yourself on the development server, 
   it might help to do a refresh of the page, or to restart the browser.
@@ -182,10 +182,10 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 
 # 2015-11-02
 * Data update of etcbc4b
-  Version **4b** has been designated at a moving version untill the stable version **4s** arrives.
+  Version **4b** has been designated at a moving version until the stable version **4s** arrives.
   We change our plans, since we cannot yet predict when 4s will arrive and we need a good version of the data now. 
 
-  Today version 4b has been updated with the most recent version of the etcbc data.
+  Today version 4b has been updated with the most recent version of the ETCBC data.
   It is still called 4b, but the data is new.
 
   Please re-execute all queries that you have run on data version 4b before.
@@ -239,7 +239,7 @@ or to refresh your browser after having loaded the SHEBANQ site!**
     [feature documentation]().
 * Internal links in query descriptions
   In notes, you could already enter smart markdown links to bible passages,
-  tools and other pages within shebanq.
+  tools and other pages within SHEBANQ.
   * Now you can do exactly the same in query descriptions;
   * There is an extra link type `feature:` by which you can refer to feature documentation;
   * See the [help on notes]().
@@ -253,15 +253,15 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 * Documentation
   The feature documentation has been moved from readthedocs to within SHEBANQ.
   It still is a separate git repository within ETCBC,
-  but the html build of the rst documentation is copied into the static directory of shebanq.
+  but the html build of the .rst documentation is copied into the static directory of SHEBANQ.
 * Reorganisation
   The notebooks underlying the *tools* page and their supplementary data
-  have been moved to a separate github repository,
-  *shebanq-tools*, which is included in shebanq as a git submodule.
+  have been moved to a separate GitHub repository,
+  *SHEBANQ-tools*, which is included in SHEBANQ as a git submodule.
 
 # 2015-10-02
 * Ketiv-Qere
-  Up till now, SHEBANQ only showed the unvocalized *ketiv*
+  Up till now, SHEBANQ only showed the unvocalised *ketiv*
   at places where there is a divergence between qere and ketiv.
   Now the vocalized *qere* is shown in the text, preceded by a masora circle.
   If you want to know what the ketiv is, click on the verse number to go to data view,
@@ -291,7 +291,7 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 
 # 2015-09-22
 * Verbal System in Poetry
-  Yesterday Dr. Gino Kalkman defended his Ph.D thesis
+  Yesterday Dr. Gino Kalkman defended his Ph.D. thesis
   *Verbal Forms in Biblical Hebrew Poetry: Poetical Freedom or Linguistic System?*
   at the VU University Amsterdam.
   Today, his companion notebooks have been added to SHEBANQ.
@@ -314,7 +314,7 @@ or to refresh your browser after having loaded the SHEBANQ site!**
   Besides general markdown shaped hyperlinks, you can now also put internal links in your notes:
   * *chapter references* `[see also Ex 5](Exodus 5)`
   * *verse references* `[see also Ex 5:3](Exodus 5:3)`
-  * *shebanq references* `[see query Aramaic](shebanq:?id=515&amp;page=1&amp;version=4&amp;mr=r&amp;qw=q&amp;tp=txt_tb1)` 
+  * *SHEBANQ references* `[see query Aramaic](SHEBANQ:?id=515&amp;page=1&amp;version=4&amp;mr=r&amp;qw=q&amp;tp=txt_tb1)` 
   You can get these links from the *Cite* drawer in the lower left corner (use the note link )
   * *tool references* `[see crossref](tool=parallel)` 
   * *tool results references* `[see crossref](tool:parallel/files/chapters/Genesis_5_vs_Genesis_9.html)` 
@@ -328,12 +328,12 @@ A minor update of the SHEBANQ website with:
   There is a new menu item and page for a collection of tools,
   which are LAF-Fabric notebooks that accomplish something useful.
   See for example the tool for finding
-  [Parallel Passages]().
+  [Parallel Passages]()
   or categorizing
   [Verbal Valence]().
 * Cross references
   The outcome of the 
-  [Parallel Passages]().
+  [Parallel Passages]()
   has been imported in SHEBANQ as a note set:
   [crossref]().
 * Home page
@@ -353,8 +353,8 @@ A tiny update of the SHEBANQ website with:
 * Pretty hyperlinks in notes
   You can now enter markdown shaped hyperlinks in your notes.
   In non-edit mode people will see for example this markdown link
-  `[shebanq logo](http://arxiv.org/abs/1501.01866)` as the clickable link
-  [shebanq logo](http://arxiv.org/abs/1501.01866).
+  `[SHEBANQ logo](http://arxiv.org/abs/1501.01866)` as the clickable link
+  [SHEBANQ logo](http://arxiv.org/abs/1501.01866).
 * Show notes automatically
   If a page of text is opened in notes view, notes can be fetched automatically.
 
@@ -363,7 +363,7 @@ A minor update of the SHEBANQ website with:
 * Verbal valence
   The meaning of a verb is strongly dependent on the patterns of constituents in the clause
    Janet Dyk and Reinoud Oosting and Oliver Glanz
-  are researching the the nature of this dependency
+  are researching the nature of this dependency
    Results of this study will be incorporated into SHEBANQ.
   Think of a context-dependent refinement of the glosses for verbs,
   including the reasons why a particular gloss has been suggested in a particular context.
@@ -371,7 +371,7 @@ A minor update of the SHEBANQ website with:
   This is really work in progress.
   That is why we do not incorporate valence data into the ETCBC database yet,
   but we do make our results available as **notes**.
-  These notes areactually generated with the help of LAF-Fabric.
+  These notes are actually generated with the help of LAF-Fabric.
   See the [valence tool](), and see the
   [valence]() note set to inspect the ongoing work.
 * Modified notes view
@@ -399,7 +399,7 @@ A minor update of the SHEBANQ website with:
 # 2015-06-15
 A minor update of the SHEBANQ website with:
 * Small fixes
-  Checked all javascript code for undeclared global variables. They may cause an error in Internet Explorer.
+  Checked all JavaScript code for undeclared global variables. They may cause an error in Internet Explorer.
 
 # 2015-06-04
 A minor update of the SHEBANQ website with:
@@ -425,20 +425,20 @@ A minor update of the SHEBANQ website with:
   form a research and study community that observe civil codes of conduct.
 * Small fixes
   If a user was not logged in, the edit controls for notes were still visible.
-  They even worked. Not anymore.
+  They even worked. Not any more.
 
 # 2015-05-28
 A minor update of the SHEBANQ website with:
-* Upload manual annotations as csv file
+* Upload manual annotations as CSV file
   Think of this scenario: in LAF-Fabric you run an algorithm
   that has to decide whether complements of NTN are locative or an indirect object.
   There are more than 1000 relevant cases, and you want to inspect the outcomes
   of the algorithm, especially the uncertain cases.
   Then you can use LAF-Fabric to export the outcomes as a
-  well-formatted csv file and upload this file into SHEBANQ.
+  well-formatted CSV file and upload this file into SHEBANQ.
   See the [ntn-loca]() note set as an example.
   This feature can only be used if you have been approved as an uploader
-  (contact [shebanq@ancient-data.org](mailto:shebanq@ancient-data.org)).
+  (contact [shebanq@ancient-data.org](mailto:SHEBANQ@ancient-data.org)).
 * Small fixes and optimizations
   These have to do with the manual note machinery. 
   It had to be adapted slightly to support bulk uploads of notes.
@@ -450,7 +450,7 @@ A major update of the SHEBANQ website with:
   You can share and publish them your annotations.
   These annotations can be given a keyword.
   SHEBANQ will provide an overview of shared manual annotation sets per user and keyword.
-  You can see on a chart where they are, and they can be downloaded as csv.
+  You can see on a chart where they are, and they can be downloaded as CSV.
 * Added the `pdp` feature in data view
   The database contains the feature `sp` (part of speech),
   but there is also a *phrase dependent* part of speech.
@@ -471,7 +471,7 @@ A data update of the SHEBANQ website with:
 # 2015-04-22
 A minor update of the SHEBANQ website with:
 * Improvements in Nicolai tabbed view
-  You can now add inline comments.
+  You can now add in-line comments.
   They cannot be *saved* to SHEBANQ
   but you can copy and paste pages with comments to other applications.
 
@@ -516,7 +516,7 @@ A fair update of the SHEBANQ website with:
   The behaviour of word highlighting when switching versions was confusing.
   This was caused by the fact that the identifiers of words were not consistent across data versions.
   Now I have chosen an identifier scheme that is as consistent as possible across versions.
-  That means that the color you assign to a word in one version will also be used
+  That means that the colour you assign to a word in one version will also be used
   for the same word in another version of the data.
 * Small fixes in highlighting.
 
@@ -555,7 +555,7 @@ A **major** update of the SHEBANQ website with:
   no doubt new bugs have been introduced ... 
 * The tree with queries is now neatly sorted on the names of organizations, projects, users and queries.
 * It is possible to have multiple charts open at the same time, which eases comparisons between versions of the data.
-* Some cases where the csv production lead to an internal error have been fixed.
+* Some cases where the CSV production lead to an internal error have been fixed.
 * There is no longer a data view for whole pages; this turned out to be slow and jerky in the browser.
   Instead, you can quickly get the underlying data per verse, just click the verse number.
 * The series of steps to create a new query has been explained better.
@@ -575,17 +575,17 @@ A **major** update of the SHEBANQ website with:
 
 # 2015-03-25
 A minor update of the SHEBANQ website with:
-* Bugfix: in Internet Explorer the dialogs for selecting books and chapters did not function.
+* Bug fix: in Internet Explorer the dialogs for selecting books and chapters did not function.
   Thanks to Reinoud Oosting and Marjanne Kaajan for spotting this.
   In fact, this was not IE's fault, but mine:
-  in the Javascript code for SHEBANQ there were a number of variables floating around
+  in the JavaScript code for SHEBANQ there were a number of variables floating around
   that had not been declared with *var*.
   Still, I do not promise that SHEBANQ works well with IE,
   but at the moment I do not see IE-specific bugs.
 
 # 2015-03-14
 A minor update of the SHEBANQ website with:
-* Bugfix: \ in queries where doubled upon saving
+* Bug fix: \ in queries where doubled upon saving
   Thanks to Reinoud Oosting for spotting this.
 * Provide updated chart and execution datetime after modifying a query.
   After modifying a query, the chart and execution date-time were not refreshed.
@@ -611,7 +611,7 @@ A minor update of the SHEBANQ website with:
 # 2015-03-03
 A minor update of the SHEBANQ website with:
 * Proudly carrying the DH2014 Award for Best Tool or Suite of Tools
- [![i]({{=URL('static', 'images/DHAwards2014-tool.png')}})idth="200px")](http://dhawards.org/dhawards2014/results/) 
+ [![i](Images/DHAwards2014-tool.png)](http://dhawards.org/dhawards2014/results/) 
 * Data view per verse
   Loading the data view for a whole chapter is not very practical.
   There is now also the option to load data per verse.
@@ -683,9 +683,9 @@ A minor update of the SHEBANQ website with:
 * Better security
   * Non-public queries are no longer visible to non-logged-in users
     and to users that have not created those queries.
-    The fact that it was possible (by manipulating the url parameters) was a bug.
-  * SHEBANQ is now much more resistant against manipulation of the url parameters and the cookies.
-    No matter how contrived the url parameters or the contents of the cookies,
+    The fact that it was possible (by manipulating the URL parameters) was a bug.
+  * SHEBANQ is now much more resistant against manipulation of the URL parameters and the cookies.
+    No matter how contrived the URL parameters or the contents of the cookies,
     SHEBANQ only looks at a definite set of parameters,
     and parses their values rigorously. All illegal values are detected
     and translated to harmless default values.
@@ -701,7 +701,7 @@ A minor update of the SHEBANQ website with:
   There are 929 chapters, and there are 853 blocks.
   The charts now make more sense from a statistical perspective,
   but navigating to an individual chapter is sometimes less easy, because some blocks contain several chapters.
-  The color coding has been refined a little.
+  The colour coding has been refined a little.
 * Previous and next controls
   There are now controls for going to the next and previous page or chapter.
   So you can page forward and backward without calling up the *other pages* or 
@@ -711,7 +711,7 @@ A minor update of the SHEBANQ website with:
 A minor update of the SHEBANQ website with:
 * Better viewing of query texts
   The text of a query is where the tricks are played, so they should not be crammed in a small square.
-  Now they can be viewed on a big canvas in a resizable dialog box.
+  Now they can be viewed on a big canvas in a resizeable dialog box.
   Endlich können wir die Querien von dem Oliver mal wirklich anschauen!
 
 # 2015-02-03
@@ -770,22 +770,22 @@ A minor update of the SHEBANQ website with:
   Errors in executing queries are better reported now. The error message is shown under the Execute button/
 * performance improvements
   Executing queries is faster, because the storing of query results has been implemented better.
-* mainainability improved
+* maintainability improved
   A major hoop has been removed concerning query execution.
   Before this change, a query was sent to a tomcat service,
   that talked through Java bindings with Emdros.
-  Now, Shebanq, which is written in Python, talks directly through Python
+  Now, SHEBANQ, which is written in Python, talks directly through Python
   bindings with Emdros.
-  This will help future additions of functionality greatly, and it makes Shebanq much easier to
+  This will help future additions of functionality greatly, and it makes SHEBANQ much easier to
   install and maintain.
   It seems that the performance benefits for individual queries.
   It remains to be seen how performance will keep up when doing many concurrent queries.
 
 # 2015-01-15
 A minor update of the SHEBANQ website with:
-* csv export
+* CSV export
   From the page that shows a list of query results of word occurrence results,
-  you can download a customizable csv file of
+  you can download a customizable CSV file of
   the listed items. Each item occupies a row in which also the passage is indicated.
   We hope this helps for getting data ready for statistical analysis.
 
@@ -821,7 +821,7 @@ Currently we are aware of:
     [very hard]()
     to work around the issues, so that you can enjoy the otherwise beautiful typography even on your iPad.
     N.B.: to our great pleasure we obeserved that as of Safari 7.1 on OSX 10.9.5
-    there is no need for a work-around anymore.
+    there is no need for a work-around any more.
 
 # Earlier
 [Queries-as-Annotations](http://annotation-paradigm.readthedocs.org/en/latest/queries-as-annotations/history.html)

@@ -12,11 +12,13 @@ left.
 ![x1](Shots/Note-Make1.png)
 
 You can then enter your text in the big middle space.
-[Markdown](https://guides.github.com/features/mastering-markdown/#syntax)
-is supported.
 You can also copy and paste Hebrew text from SHEBANQ here.
+
+[Markdown](https://guides.github.com/features/mastering-markdown/#syntax)
+is supported. Markdown is handy to put clickable links in your notes 
 See [advanced](Advanced-Markdown) for some special effects that you have at your disposal
 in SHEBANQ Markdown fields.
+Here we have used a special effect to make a cross-reference to another page.
 
 When you are done, click the check mark.
 

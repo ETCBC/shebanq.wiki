@@ -6,7 +6,7 @@ Just click on a version indicator to switch SHEBANQ to that version.
 Versions correspond to the ongoing work of encoding the linguistic
 information in the BHSA database.
 
-In SHEBANQ most versions are **fixed**: they do not change anymore.
+In SHEBANQ most versions are **fixed**: they do not change any more.
 It is safe to publish queries and annotations for these versions.
 
 There is one **continuous** version, `c`. 

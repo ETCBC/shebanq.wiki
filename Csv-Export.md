@@ -3,7 +3,7 @@ You can export data as CSV files.
 ![x](Shots/Csv1.png)
 
 Once you have navigated to a single query, word, or note set in the right side bar,
-you can click on of the icons for a csv export.
+you can click on of the icons for a CSV export.
 
 The first export button gives you a standard set of columns for your data.
 

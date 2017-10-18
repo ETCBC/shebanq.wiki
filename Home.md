@@ -20,7 +20,7 @@ In SHEBANQ you can ...
   where specific words occur and where your
   query results are.
 * [export](Csv-Export)
-  result lists as csv files.
+  result lists as CSV files.
 
 # What you can do outside SHEBANQ
 You can add your own study and connect the results to SHEBANQ.
