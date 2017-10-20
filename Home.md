@@ -59,10 +59,10 @@ Another way of navigating is by means of the cross-references between similar pa
 set
 [crossref](https://shebanq.ancient-data.org/hebrew/note?version=4b&id=Mnxjcm9zc3JlZg__&tp=txt_tb1&nget=v).
 
-The data that underlies the text can be viewed by pressing the *data* button.
+The data that underlies the text of a verse can be viewed by clicking on the verse number.
 
 ## Next step: make your own queries and notes
-You can contribute queries and notes yourself, but then you have to register/login.
+You can contribute queries and notes yourself, after loggin in.
 
 When writing a query, 
 by filling in your institution and your project you provide other users with a bit of context.
