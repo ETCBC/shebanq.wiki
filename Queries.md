@@ -25,3 +25,5 @@ If you check the box left to a query, you *mute* the query.
 That means it will not show up in the [sidebar next to chapters](Queries-By-Chapter).
 
 See [making queries](Query-Make) for the way you can add your own queries.
+
+[next: queries by chapter](Queries-By-Chapter)

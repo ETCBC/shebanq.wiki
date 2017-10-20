@@ -14,3 +14,5 @@ will be added to the Hebrew entry.
 If you click the Hebrew entry, you will be taken to a [result list](Words-By-Result) view of that word.  
 
 ![x](Shots/Lexicon.png)
+
+[next: words by chapter](Words-By-Chapter)

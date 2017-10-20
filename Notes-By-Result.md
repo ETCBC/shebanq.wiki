@@ -18,3 +18,4 @@ Notes are always attached to a specific *version* of the data.
 So if you have entered notes in version `2017`, you will not see them in version `4b`,
 for example.
 
+[next: writing notes](Note-Make)

@@ -19,3 +19,5 @@ click on the word [bhsa](https://etcbc.github.io/bhsa/) on the left of the
 version indicators.
 
 ![x](Shots/Versions.png)
+
+[next: lexicon](Lexicon)

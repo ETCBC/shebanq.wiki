@@ -8,3 +8,5 @@ you see a list
 of all highlighted words, from which you can navigate to more information about that word.
 
 ![x](Shots/Words-By-Chapter.png)
+
+[next: words by result](Words-By-Result)

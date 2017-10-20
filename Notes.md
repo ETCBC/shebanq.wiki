@@ -14,3 +14,4 @@ That means it will not show up in the [sidebar next to chapters](Notes-By-Chapte
 
 See [writing notes](Note-Make) for the way you can add your own notes.
 
+[next: notes by chapter](Notes-By-Chapter)

@@ -6,3 +6,5 @@ There is a lot more around, we'll see that later.
 
 ![x](Shots/Text-By-Chapter.png)
 
+---
+[next: text by result](Text-By-Result)

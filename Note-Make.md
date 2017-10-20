@@ -25,3 +25,5 @@ When you are done, click the check mark.
 ![x2](Shots/Note-Make2.png)
 
 Observe how you have made a convenient, clickable cross reference.
+
+[next: bulk uploading notes](Notes-Bulk)

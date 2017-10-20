@@ -11,3 +11,6 @@ If you click on the book-chapter part, you are taken to that chapter in
 
 ![x](Shots/Text-By-Result.png)
 
+---
+
+[next: text display](Text-Display)

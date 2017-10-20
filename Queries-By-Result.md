@@ -15,3 +15,5 @@ so that you always see the results in the version for which the query has been d
 
 ![x](Shots/Queries-By-Result.png)
 
+[next: making queries](query-Make)
+

@@ -8,3 +8,5 @@ Text can be displayed in several modes:
   * Notes view
 
 ![x](Shots/Text-Display.png)
+
+[next: data view](Data-View)

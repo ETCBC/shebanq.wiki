@@ -18,3 +18,4 @@ external    | `[story](http://arxiv.org/abs/1501.01866)`
 internal    | `[aramaic](shebanq:?id=515&page=1&version=4&mr=r&qw=q&tp=txt_tb1)`
 feature     | `[part of speech](feature:sp)`
 
+[start: text by chapter](Text-By-Chapter)
