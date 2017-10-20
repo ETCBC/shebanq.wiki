@@ -110,7 +110,7 @@ param | value
 `mr`      | should be `m`, no choice here;
 `wget`    | should be `v`, no choice here;
 `wactive` | should be `hlcustom`, no choice here;
-`book`    | name of the bible book, spelled exactly as in SHEBANQ
+`book`    | name of the bible book, spelled exactly as in SHEBANQ, when the Latin language has been chosen for the display of book names
 `chapter` | chapter number
 `verse`   | verse number
 `tr`      | either `hb` (Hebrew text) or `ph` (phonetic text)
@@ -120,7 +120,7 @@ param | value
 **Note**
 The id of a lexeme can be found by looking up the lexeme in SHEBANQ, and *citing* it.
 You can also transform the lexeme to get the `id` by applying the following rules:
-* the lexeme id has the shape: `1*translit*` or `2*translit*` where
+* the lexeme id has the shape: `1`*translit* or `2`*translit* where
   * `1` is used for Hebrew words and
   * `2` for Aramaic words;
 * *translit* is the ETCBC transliteration of the lexeme,

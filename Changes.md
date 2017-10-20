@@ -1,6 +1,22 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2017-10-20
+* Enumeration types.
+  After the first import of versions `2017` and `c` it turned out that some features
+  could not be queried by means of the `IN` relationship, as in
+
+  ```
+  [chapter book IN (Genesis, Exodus)]
+  ```
+
+  In earlier versions this used to be possible.
+  The root cause was that the MQL we generated, did not make use of *enumeration* types.
+  We have fixed this by generating an enumeration type for every feature with
+  a limited number of name-like  values.
+  See also the
+  [text-fabric-wiki](https://github.com/Dans-labs/text-fabric/wiki/News).
+
 # 2017-10-14
 * New logos
   Cody Kingham provided us with a clever new ETCBC logo, designed by Joshua Breland.
