@@ -62,7 +62,7 @@ set
 The data that underlies the text of a verse can be viewed by clicking on the verse number.
 
 ## Next step: make your own queries and notes
-You can contribute queries and notes yourself, after loggin in.
+You can contribute queries and notes yourself, after logging in.
 
 When writing a query, 
 by filling in your institution and your project you provide other users with a bit of context.
