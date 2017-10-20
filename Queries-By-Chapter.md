@@ -11,4 +11,5 @@ queries with each other.
 
 ![x](Shots/Queries-By-Chapter.png)
 
+---
 [next: queries by result](Queries-By-Result)

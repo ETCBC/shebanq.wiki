@@ -26,4 +26,5 @@ That means it will not show up in the [sidebar next to chapters](Queries-By-Chap
 
 See [making queries](Query-Make) for the way you can add your own queries.
 
+---
 [next: queries by chapter](Queries-By-Chapter)

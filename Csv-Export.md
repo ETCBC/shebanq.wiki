@@ -24,4 +24,5 @@ When you export using button 3, you get a table like this in your Downloads fold
 
 ![x](Shots/Csv3.png)
 
+---
 [next: share and publish](Share-Publish)

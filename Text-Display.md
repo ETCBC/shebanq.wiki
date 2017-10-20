@@ -9,4 +9,5 @@ Text can be displayed in several modes:
 
 ![x](Shots/Text-Display.png)
 
+---
 [next: data view](Data-View)

@@ -7,4 +7,5 @@ of the chosen word and you can navigate to different versions.
 
 ![x](Shots/Words-By-Result.png)
 
+---
 [next: queries](Queries)

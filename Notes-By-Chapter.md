@@ -15,4 +15,5 @@ will be displayed.
 
 ![x2](Shots/Notes-By-Chapter2.png)
 
+---
 [next: notes by results](Notes-By-Result)

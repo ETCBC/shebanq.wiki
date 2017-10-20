@@ -26,4 +26,5 @@ When you are done, click the check mark.
 
 Observe how you have made a convenient, clickable cross reference.
 
+---
 [next: bulk uploading notes](Notes-Bulk)

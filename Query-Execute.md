@@ -9,4 +9,5 @@ this badge changes in *results out of date*.
 
 ![x](Shots/Query-Execute.png)
 
+---
 [next: notes](Notes)

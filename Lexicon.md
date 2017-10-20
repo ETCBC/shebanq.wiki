@@ -15,4 +15,5 @@ If you click the Hebrew entry, you will be taken to a [result list](Words-By-Res
 
 ![x](Shots/Lexicon.png)
 
+---
 [next: words by chapter](Words-By-Chapter)

@@ -20,4 +20,5 @@ version indicators.
 
 ![x](Shots/Versions.png)
 
+---
 [next: lexicon](Lexicon)

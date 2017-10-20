@@ -87,4 +87,5 @@ Each of the keywords acts as a name for your set of nodes.
 ### ntext
 The actual text of the note; at most 512 characters.
 
+---
 [next: charts](Charts)
