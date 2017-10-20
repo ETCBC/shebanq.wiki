@@ -1,4 +1,7 @@
-[Wiki Home](Home)
+### About
+* [Home](Home)
+* [Team](Team)
+* [Sources](Sources)
 
 ### Reference
 
@@ -50,10 +53,8 @@
 #### Advanced
 * [Markdown](Advanced-Markdown)
 
-### [Team](Team)
-
 ### History
-* [Laboratory-Sharing-Experiences](https://arxiv.org/abs/1501.01866)
-* [Source materials](Sources)
 * [Changes](Changes)
+* [Earlier tools](Tools-Overview)
+* [Laboratory-Sharing-Experiences](https://arxiv.org/abs/1501.01866)
 * [QDF format](Documents/qdf1.33-2014-03-26.pdf)
