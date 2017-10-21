@@ -1,6 +1,15 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2017-10-21
+* Enumeration types (continued).
+  We have generated enumeration types for eligible features in our previous update.
+  However, we constructed a new enum type for every feature.
+  But MQL cannot compare values of different types.
+  So we lost the possibility to compare a `ps` with a `prs_ps`, although
+  both have the same set of values.
+  We resorted to a crude solution: we amalgamated all enum types into one.
+
 # 2017-10-20
 * Enumeration types.
   After the first import of versions `2017` and `c` it turned out that some features
