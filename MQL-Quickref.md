@@ -1,3 +1,7 @@
+Full guide: [MQL Query Guide](Documents/MQL-Query-Guide.pdf)
+
+---
+
 The general shape of a query is as follows
 (the line numbers are not part of the query)
 
