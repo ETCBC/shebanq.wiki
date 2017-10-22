@@ -1,5 +1,5 @@
 
-<style>
+<style type="text/css">
 .h {
     font-size: xx-large;
     font-family: "Ezra SIL", "SBL Hebrew", sans-serif;
