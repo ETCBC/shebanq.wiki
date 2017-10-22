@@ -1,8 +1,15 @@
 
+<style>
+.h {
+    font-size: xx-large;
+    font-family: "Ezra SIL", "SBL Hebrew", sans-serif;
+}
+</style>
+
 unicode | glyph | name | transcription
 ---|---|---|---
 05E9 | ש | LETTER SHIN | `#`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
-05BE | ־ | PUNCTUATION MAQAF | `&`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
+05BE | <span class="h">־</span> | PUNCTUATION MAQAF | `&`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
 05AF |  ֯ | MARK MASORA CIRCLE | `*`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
 05BF |  ֿ | POINT RAFE | `,`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
 05BC |  ּ | POINT DAGESH OR MAPIQ |￼`.`
