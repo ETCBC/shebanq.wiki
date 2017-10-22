@@ -1,16 +1,9 @@
 
-<style type="text/css">
-.h {
-    font-size: xx-large;
-    font-family: "Ezra SIL", "SBL Hebrew", sans-serif;
-}
-</style>
-
 unicode | glyph | name | transcription
 ---|---|---|---
-05E9 | ש | LETTER SHIN | `#`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
-05BE | <span class="h">־</span> | PUNCTUATION MAQAF | `&`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
-05AF |  ֯ | MARK MASORA CIRCLE | `*`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
+05E9 | <span style="font-size: xx-large;font-family:"Ezra SIL","SBL Hebrew",sans-serif;">ש</span> | LETTER SHIN | `#`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
+05BE | <span style="font-size: xx-large;font-family:"Ezra SIL","SBL Hebrew",sans-serif;">־</span> | PUNCTUATION MAQAF | `&`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
+05AF | <span style="font-size: xx-large;font-family:"Ezra SIL","SBL Hebrew",sans-serif;"> ֯</span> | MARK MASORA CIRCLE | `*`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
 05BF |  ֿ | POINT RAFE | `,`￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
 05BC |  ּ | POINT DAGESH OR MAPIQ |￼`.`
 05C1 | ׁׁ | POINT SHIN DOT | `.c`
