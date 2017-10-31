@@ -4,7 +4,7 @@ All about [SHEBANQ](https://shebanq.ancient-data.org):
 * [Team](Team)
 * [Sources](Sources)
 * [Quick start](#quick-start)
-* [How to use SHEBANQ]()
+* [How to use SHEBANQ](#how-to-work-with-shebanq)
 
 # Quick start
 **We rely on your curiosity and urge to click on everything
