@@ -105,6 +105,9 @@ See how it is done in
 and
 [valence](https://github.com/ETCBC/valence).
 
+Have a look at [Martijn Naaijers course materials](Courses) if you are interested in R-analysis
+of the Hebrew data.
+
 At this stage, you might want to consult the
 [references to the ETCBC method](https://etcbc.github.io/bhsa/references).
 

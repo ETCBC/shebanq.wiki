@@ -13,6 +13,7 @@
 * [REST API](REST-Api)
 
 ### Help
+* [Courses](Courses)
 
 #### Text
 * [By chapter](Text-By-Chapter)
