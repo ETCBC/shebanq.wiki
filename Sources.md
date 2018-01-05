@@ -153,5 +153,6 @@ References
     [Chapter 18](https://doi.org/10.5334/bbi.18)
     in
     [CLARIN in the Low Countries](https://doi.org/10.5334/bbi).
-    [Pre-published on Arxiv](http://arxiv.org/abs/1501.01866)
+    Pre-published on
+    [Arxiv](http://arxiv.org/abs/1501.01866)
 *   [ETCBC references](https://etcbc.github.io/bhsa/references)

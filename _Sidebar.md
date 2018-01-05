@@ -57,5 +57,5 @@
 ### History
 * [Changes](Changes)
 * [Earlier tools](Tools-Overview)
-* [Laboratory-Sharing-Experiences](https://arxiv.org/abs/1501.01866)
+* [Laboratory-Sharing-Experiences](https://doi.org/10.5334/bbi.18)
 * [QDF format](Documents/qdf1.33-2014-03-26.pdf)
