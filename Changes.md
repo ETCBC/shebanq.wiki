@@ -1,6 +1,15 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2018-01-17
+* The `feature `language` used to contain the values `Hebrew` and `Aramaic`, at least in SHEBANQ.
+  But since we use the pipeline to generate data for SHEBANQ, the `language` feature contains the 
+  ISO codes instead: `hbo` and `arc`.
+  Because these values are now pervasive in the TF sources and in SHEBANQ, I have decided to leave
+  the feature `language` as it is now: with the ISO codes.
+  But I have added a new feature `languageEN`, which contains the values `Hebrew` and `Aramaic`.
+  Probably `languageEN` will be deprecated in the future. 
+
 # 2017-10-21
 * Enumeration types (continued).
   We have generated enumeration types for eligible features in our previous update.
