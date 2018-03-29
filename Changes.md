@@ -1,6 +1,12 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2018-03-29
+* SHEBANQ links to James Cuénod's ParaBible. On every chapter page, there is a ParaBible icon.
+  Click it, and you go to the same chapter in ParaBible.
+  ParaBbile offers rich search capabilities, which can be used more fluently than SHEBANQ queries.
+  Try it out and see what works best for you.
+
 # 2018-01-17
 * The `feature `language` used to contain the values `Hebrew` and `Aramaic`, at least in SHEBANQ.
   But since we use the pipeline to generate data for SHEBANQ, the `language` feature contains the 
