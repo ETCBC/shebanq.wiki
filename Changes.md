@@ -1,6 +1,14 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2018-08-08
+* Data update in version `c`. Christiaan Erwich and Cody Kingham ran the first
+  part of the [pipeline](https://github.com/etcbc/pipeline), transporting data from within
+  the ETCBC to Text-Fabric data in several GitHub repositories. After that, Dirk Roorda
+  executed the second part of the pipeline, which composes an MQL database and a MySQL database
+  out of the GitHub repositories. These databases were imported into the SHEBANQ server that
+  runs within the [DANS/KNAW](https://www.knaw.nl/nl/instituten/dans) infrastructure.
+
 # 2018-03-29
 * SHEBANQ links to James Cuénod's ParaBible. On every chapter page, there is a ParaBible icon.
   Click it, and you go to the same chapter in ParaBible.
