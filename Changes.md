@@ -1,6 +1,10 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2018-09-10
+* Right-to-left in data view was broken in Safari. 
+  Fixed by adding the CSS attribute `unicode-bidi: bidi-override` in a number of places.
+
 # 2018-08-08
 * Data update in version `c`. Christiaan Erwich and Cody Kingham ran the first
   part of the [pipeline](https://github.com/etcbc/pipeline), transporting data from within
