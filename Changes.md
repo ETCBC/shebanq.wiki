@@ -1,6 +1,11 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2018-09-27
+* Left-to-right in verse numbers was not applied. Now it is.
+* SHEBANQ contained a fix to adjust spacing between Hebrew letters in Chrome.
+  That is not needed anymore.
+
 # 2018-09-10
 * Right-to-left in data view was broken in Safari. 
   Fixed by adding the CSS attribute `unicode-bidi: bidi-override` in a number of places.
