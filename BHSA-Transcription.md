@@ -1,112 +1,112 @@
 
 # Consonants
 
-transcription | unicode | glyph | phonetic | remarks | name
+transcription | glyph | phonetic | remarks | name | unicode
 ---|---|---|---|---|---
-`>`  | 05D0 | א | `ʔ` | when not *mater lectionis* | *letter* alef
-`B`  | 05D1 | ב | `b` / `v` | forte / lene | *letter* bet
-`G`  | 05D2 | ג | `g` / `ḡ` | forte / lene | *letter* gimel
-`D`  | 05D3 | ד | `d` / `ḏ` | forte / lene | *letter* dalet
-`H`  | 05D4 | ה | `h` | also with *mappiq*; when not *mater lectionis* | *letter* he
-`W`  | 05D5 | ו | `w` / `û` | when not part of a long vowel / with dagesh | *letter* vav
-`Z`  | 05D6 | ז | `z` | | *letter* zayin
-`X`  | 05D7 | ח | `ḥ` | | *letter* het
-`V`  | 05D8 | ט | `ṭ` | | *letter* tet
-`J`  | 05D9 | י | `y` | when not part of long vowel | *letter* yod
-`K`  | 05DB | כ | `k` / `ḵ` | forte / lene | *letter* kaf
-`k`  | 05DA | ך | `k` / `ḵ` | forte / lene | *letter* final kaf
-`L`  | 05DC | ל | `l` | | *letter* lamed
-`M`  | 05DE | מ | `m` | | *letter* mem
-`m`  | 05DD | ם | `m` | | *letter* final mem
-`N`  | 05E0 | נ | `n` | | *letter* nun
-`n`  | 05DF | ן | `n` | | *letter* final nun
-`S`  | 05E1 | ס | `s` | | *letter* samekh
-`<`  | 05E2 | ע | `ʕ` | | *letter* ayin
-`P`  | 05E4 | פ | `p` / `f` | forte / lene | *letter* pe
-`p`  | 05E3 | ף | `p` / `f` | forte / lene | *letter* final pe
-`Y`  | 05E6 | צ | `ṣ` | | *letter* tsadi
-`y`  | 05E5 | ץ | `ṣ` | | *letter* final tsadi
-`Q`  | 05E7 | ק | `q` | | *letter* qof
-`R`  | 05E8 | ר | `r` | | *letter* resh
-`#`  | 05E9 | ש |  | | *letter* shin
-`C`  | FB2A | שׁ | `š` | | *letter* shin with shin dot
-`F`  | FB2B | שׂ | `ś` | | *letter* shin with sin dot
-`T`  | 05EA | ת | `t` / `ṯ` | forte / lene | *letter* tav
+`>`  | א | `ʔ` | when not *mater lectionis* | *letter* alef | 05D0
+`B`  | ב | `b` / `v` | forte / lene | *letter* bet | 05D1
+`G`  | ג | `g` / `ḡ` | forte / lene | *letter* gimel | 05D2
+`D`  | ד | `d` / `ḏ` | forte / lene | *letter* dalet | 05D3
+`H`  | ה | `h` | also with *mappiq*; when not *mater lectionis* | *letter* he | 05D4
+`W`  | ו | `w` / `û` | when not part of a long vowel / with dagesh | *letter* vav | 05D5
+`Z`  | ז | `z` | | *letter* zayin | 05D6
+`X`  | ח | `ḥ` | | *letter* het | 05D7
+`V`  | ט | `ṭ` | | *letter* tet | 05D8
+`J`  | י | `y` | when not part of long vowel | *letter* yod | 05D9
+`K`  | כ | `k` / `ḵ` | forte / lene | *letter* kaf | 05DB
+`k`  | ך | `k` / `ḵ` | forte / lene | *letter* final kaf | 05DA
+`L`  | ל | `l` | | *letter* lamed | 05DC
+`M`  | מ | `m` | | *letter* mem | 05DE
+`m`  | ם | `m` | | *letter* final mem | 05DD
+`N`  | נ | `n` | | *letter* nun | 05E0
+`n`  | ן | `n` | | *letter* final nun | 05DF
+`S`  | ס | `s` | | *letter* samekh | 05E1
+`<`  | ע | `ʕ` | | *letter* ayin | 05E2
+`P`  | פ | `p` / `f` | forte / lene | *letter* pe | 05E4
+`p`  | ף | `p` / `f` | forte / lene | *letter* final pe | 05E3
+`Y`  | צ | `ṣ` | | *letter* tsadi | 05E6
+`y`  | ץ | `ṣ` | | *letter* final tsadi | 05E5
+`Q`  | ק | `q` | | *letter* qof | 05E7
+`R`  | ר | `r` | | *letter* resh | 05E8
+`#`  | ש |  | | *letter* shin | 05E9
+`C`  | שׁ | `š` | | *letter* shin with shin dot | FB2A
+`F`  | שׂ | `ś` | | *letter* shin with sin dot | FB2B
+`T`  | ת | `t` / `ṯ` | forte / lene | *letter* tav | 05EA
 
 # Vowels/Points/Marks
 
-transcription | unicode | glyph | phonetic | remarks | name
+transcription | glyph | phonetic | remarks | name | unicode
 ---|---|---|---|---|---
-`A`  | 05B7 |  ַ | `a` (`ₐ`) | (*furtive*) | *point* patah
-`:A` | 05B2 |  ֲ | `ᵃ` | | *point* hataf patah
-`@`  | 05B8 |  ָ | `ā` / `o` | gadol / qatan | *point* qamats
-`:@` | 05B3 |  ֳ | `ᵒ` | | *point* hataf qamats
-`E`  | 05B6 |  ֶ | `e` (`eʸ`) | (with following `י`) | *point* segol
-`:E` | 05B1 |  ֱ | `ᵉ` | | *point* hataf segol
-`;`  | 05B5 |  ֵ | `ê` / `ē` | with following `י` / alone | *point* tsere
-`I`  | 05B4 |  ִ | `î` / `i` | with following `י` / alone | *point* hiriq
-`O`  | 05B9 |  ֹ | `ô` / `ō` | with following `ו` / alone | *point* holam
-`U`  | 05BB |  ֻ | `u` | | *point* qubuts
-`:`  | 05B0 |  ְ | `ᵊ` | left out if silent | *point* sheva
+`A`  |  ַ | `a` (`ₐ`) | (*furtive*) | *point* patah | 05B7
+`:A` |  ֲ | `ᵃ` | | *point* hataf patah | 05B2
+`@`  |  ָ | `ā` / `o` | gadol / qatan | *point* qamats | 05B8
+`:@` |  ֳ | `ᵒ` | | *point* hataf qamats | 05B3
+`E`  |  ֶ | `e` (`eʸ`) | (with following `י`) | *point* segol | 05B6
+`:E` |  ֱ | `ᵉ` | | *point* hataf segol | 05B1
+`;`  |  ֵ | `ê` / `ē` | with following `י` / alone | *point* tsere | 05B5
+`I`  |  ִ | `î` / `i` | with following `י` / alone | *point* hiriq | 05B4
+`O`  |  ֹ | `ô` / `ō` | with following `ו` / alone | *point* holam | 05B9
+`U`  |  ֻ | `u` | | *point* qubuts | 05BB
+`:`  |  ְ | `ᵊ` | left out if silent | *point* sheva | 05B0
 
 # Points/Marks
 
-transcription | unicode | glyph | phonetic | remarks | name
+transcription | glyph | phonetic | remarks | name | unicode
 ---|---|---|---|---|---
-`.`  | 05BC |  ּ |  | | *point* dagesh or mapiq
-`.c` | 05C1 |  ׁ |  | | *point* shin dot
-`.f` | 05C2 |  ׂ |  | | *point* sin dot
-`,`  | 05BF |  ֿ |  | | *point* rafe
-`35` | 05BD |  ֽ | `ˈ` | | *point* meteg
-`75` | 05BD |  ֽ | `ˈ` | | *point* meteg
-`95` | 05BD |  ֽ | `ˈ` | | *point* meteg
-`52` | 05C4 |  ׄ | `ˈ` | | *mark* upper dot
-`53` | 05C5 |  ׅ | `ˈ` | | *mark* lower dot
-`*`  | 05AF |  ֯ |  | | *mark* masora circle
+`.`  |  ּ |  | | *point* dagesh or mapiq | 05BC
+`.c` |  ׁ |  | | *point* shin dot | 05C1
+`.f` |  ׂ |  | | *point* sin dot | 05C2
+`,`  |  ֿ |  | | *point* rafe | 05BF
+`35` |  ֽ | `ˈ` | | *point* meteg | 05BD
+`75` |  ֽ | `ˈ` | | *point* meteg | 05BD
+`95` |  ֽ | `ˈ` | | *point* meteg | 05BD
+`52` |  ׄ | `ˈ` | | *mark* upper dot | 05C4
+`53` |  ׅ | `ˈ` | | *mark* lower dot | 05C5
+`*`  |  ֯ |  | | *mark* masora circle | 05AF
 
 # Punctuation
 
-transcription | unicode | glyph | phonetic | remarks | name
+transcription | glyph | phonetic | remarks | name | unicode
 ---|---|---|---|---|---
-`00` | 05C3 | ׃ | `.` | | *punctuation* sof pasuq
-`05` | 05C0 | ׀ | ` ` | | *punctuation* paseq
-`ñ`  | 05C6 | ̇׆ |  | | *punctuation* nun hafukha
-`&`  | 05BE | ־ | `-` | | *punctuation* maqaf
-`_`  | 0020 |   | ` ` | | space 
+`00` | ׃ | `.` | | *punctuation* sof pasuq | 05C3
+`05` | ׀ | ` ` | | *punctuation* paseq | 05C0
+`ñ`  | ̇׆ |  | | *punctuation* nun hafukha | 05C6
+`&`  | ־ | `-` | | *punctuation* maqaf | 05BE
+`_`  |   | ` ` | | space  | 0020
 
 # Accents
 
-transcription | unicode | glyph | phonetic | remarks | name
+transcription | glyph | phonetic | remarks | name | unicode
 ---|---|---|---|---|---
-`94` | 05A7 |  ֧ | `ˈ` | | *accent* darga
-`13` | 05AD |  ֭ | `ˈ` | | *accent* dehi
-`92` | 0591 |  ֑ | `ˈ` | | *accent* etnahta
-`61` | 059C |  ֜ | `ˈ` | | *accent* geresh
-`11` | 059D |  ֝ | `ˈ` | | *accent* geresh muqdam
-`62` | 059E |  ֞ | `ˈ` | | *accent* gershayim
-`64` | 05AC |  ֬ | `ˈ` | | *accent* iluy
-`70` | 05A4 |  ֤ | `ˈ` | | *accent* mahapakh
-`71` | 05A5 |  ֥ | `ˌ` | | *accent* merkha
-`72` | 05A6 |  ֦ | `ˈ` | | *accent* merkha kefula
-`74` | 05A3 |  ֣ | `ˈ` | | *accent* munah
-`60` | 05AB |  ֫ | `ˈ` | | *accent* ole
-`03` | 0599 |  ֙ |  | | *accent* pashta
-`83` | 05A1 |  ֡ | `ˈ` | | *accent* pazer
-`33` | 05A8 |  ֨ | `ˈ` | | *accent* qadma
-`63` | 05A8 |  ֨ | `ˌ` | | *accent* qadma
-`84` | 059F |  ֟ | `ˈ` | | *accent* qarney para
-`81` | 0597 |  ֗ | `ˈ` | | *accent* revia
-`01` | 0592 |  ֒ |  | | *accent* segol
-`65` | 0593 |  ֓ | `ˈ` | | *accent* shalshelet
-`04` | 05A9 |  ֩ |  | | *accent* telisha qetana
-`24` | 05A9 |  ֩ |  | | *accent* telisha qetana
-`14` | 05A0 |  ֠ |  | | *accent* telisha gedola
-`44` | 05A0 |  ֠ |  | | *accent* telisha gedola
-`91` | 059B |  ֛ | `ˈ` | | *accent* tevir
-`73` | 0596 |  ֖ | `ˌ` | | *accent* tipeha
-`93` | 05AA |  ֪ | `ˈ` | | *accent* yerah ben yomo
-`10` | 059A |  ֚ | `ˈ` | | *accent* yetiv
-`80` | 0594 |  ֔ | `ˈ` | | *accent* zaqef qatan
-`85` | 0595 |  ֕ | `ˈ` | | *accent* zaqef gadol
-`82` | 0598 |  ֘ | `ˈ` | | *accent* zarqa
-`02` | 05AE |  ֮ | `ˈ` | | *accent* zinor
+`94` |  ֧ | `ˈ` | | *accent* darga | 05A7
+`13` |  ֭ | `ˈ` | | *accent* dehi | 05AD
+`92` |  ֑ | `ˈ` | | *accent* etnahta | 0591
+`61` |  ֜ | `ˈ` | | *accent* geresh | 059C
+`11` |  ֝ | `ˈ` | | *accent* geresh muqdam | 059D
+`62` |  ֞ | `ˈ` | | *accent* gershayim | 059E
+`64` |  ֬ | `ˈ` | | *accent* iluy | 05AC
+`70` |  ֤ | `ˈ` | | *accent* mahapakh | 05A4
+`71` |  ֥ | `ˌ` | | *accent* merkha | 05A5
+`72` |  ֦ | `ˈ` | | *accent* merkha kefula | 05A6
+`74` |  ֣ | `ˈ` | | *accent* munah | 05A3
+`60` |  ֫ | `ˈ` | | *accent* ole | 05AB
+`03` |  ֙ |  | | *accent* pashta | 0599
+`83` |  ֡ | `ˈ` | | *accent* pazer | 05A1
+`33` |  ֨ | `ˈ` | | *accent* qadma | 05A8
+`63` |  ֨ | `ˌ` | | *accent* qadma | 05A8
+`84` |  ֟ | `ˈ` | | *accent* qarney para | 059F
+`81` |  ֗ | `ˈ` | | *accent* revia | 0597
+`01` |  ֒ |  | | *accent* segol | 0592
+`65` |  ֓ | `ˈ` | | *accent* shalshelet | 0593
+`04` |  ֩ |  | | *accent* telisha qetana | 05A9
+`24` |  ֩ |  | | *accent* telisha qetana | 05A9
+`14` |  ֠ |  | | *accent* telisha gedola | 05A0
+`44` |  ֠ |  | | *accent* telisha gedola | 05A0
+`91` |  ֛ | `ˈ` | | *accent* tevir | 059B
+`73` |  ֖ | `ˌ` | | *accent* tipeha | 0596
+`93` |  ֪ | `ˈ` | | *accent* yerah ben yomo | 05AA
+`10` |  ֚ | `ˈ` | | *accent* yetiv | 059A
+`80` |  ֔ | `ˈ` | | *accent* zaqef qatan | 0594
+`85` |  ֕ | `ˈ` | | *accent* zaqef gadol | 0595
+`82` |  ֘ | `ˈ` | | *accent* zarqa | 0598
+`02` |  ֮ | `ˈ` | | *accent* zinor | 05AE
