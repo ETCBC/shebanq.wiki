@@ -8,7 +8,7 @@
 
 [![bhsa](Images/etcbc-round-xsmall.png) BHSA Feature docs](https://etcbc.github.io/bhsa/)
 
-*   [Transcription table](BHSA-Transcription)
+*   [Transcription table](https://dans-labs.github.io/text-fabric/Writing/Hebrew/)
 *   [MQL quick start](MQL-Quickref)
 *   [MQL Query Guide](Documents/MQL-Query-Guide.pdf)
 *   [MQL for Programmers](Documents/MQL-Programmers-Guide.pdf)
