@@ -1,37 +1,43 @@
-
 # Consonants
+
+Explanation: when a consonant contains an inner dot,
+it is mostly a *dagesh forte*.
+
+When the BGDKPT letters contain a dot, it is either *dagesh forte* or a *dagesh lene*.
+
+When the H contains a dot, it is called a *mappiq*.
 
 transcription | glyph | phonetic | remarks | name | unicode
 ---|---|---|---|---|---
 `>`  | א | `ʔ` | when not *mater lectionis* | *letter* alef | 05D0
-`B`  | ב | `b` / `v` | forte / lene | *letter* bet | 05D1
-`G`  | ג | `g` / `ḡ` | forte / lene | *letter* gimel | 05D2
-`D`  | ד | `d` / `ḏ` | forte / lene | *letter* dalet | 05D3
+`B`  | ב | `bb` / `b` / `v` | forte / lene / normal | *letter* bet | 05D1
+`G`  | ג | `gg` / `g` / `ḡ` | forte / lene / normal | *letter* gimel | 05D2
+`D`  | ד | `dd` / `d` / `ḏ` | forte / lene / normal | *letter* dalet | 05D3
 `H`  | ה | `h` | also with *mappiq*; when not *mater lectionis* | *letter* he | 05D4
-`W`  | ו | `w` / `û` | when not part of a long vowel / with dagesh | *letter* vav | 05D5
-`Z`  | ז | `z` | | *letter* zayin | 05D6
+`W`  | ו | `ww` / `w` / `û` | forte / when not part of a long vowel / with dagesh as vowel | *letter* vav | 05D5
+`Z`  | ז | `zz` / `z` | forte / normal | *letter* zayin | 05D6
 `X`  | ח | `ḥ` | | *letter* het | 05D7
 `V`  | ט | `ṭ` | | *letter* tet | 05D8
-`J`  | י | `y` | when not part of long vowel | *letter* yod | 05D9
-`K`  | כ | `k` / `ḵ` | forte / lene | *letter* kaf | 05DB
-`k`  | ך | `k` / `ḵ` | forte / lene | *letter* final kaf | 05DA
-`L`  | ל | `l` | | *letter* lamed | 05DC
-`M`  | מ | `m` | | *letter* mem | 05DE
+`J`  | י | `yy` / `y` | forte / when not part of long vowel | *letter* yod | 05D9
+`K`  | כ | `kk` / `k` / `ḵ` | forte / lene / normal | *letter* kaf | 05DB
+`k`  | ך | `k` / `ḵ` | forte / normal | *letter* final kaf | 05DA
+`L`  | ל | `ll` / `l` | forte / normal | *letter* lamed | 05DC
+`M`  | מ | `mm` / `m` | forte / normal | *letter* mem | 05DE
 `m`  | ם | `m` | | *letter* final mem | 05DD
-`N`  | נ | `n` | | *letter* nun | 05E0
+`N`  | נ | `nn` / `n` | forte / normal | *letter* nun | 05E0
 `n`  | ן | `n` | | *letter* final nun | 05DF
-`S`  | ס | `s` | | *letter* samekh | 05E1
+`S`  | ס | `ss` / `s` | forte / normal | *letter* samekh | 05E1
 `<`  | ע | `ʕ` | | *letter* ayin | 05E2
-`P`  | פ | `p` / `f` | forte / lene | *letter* pe | 05E4
-`p`  | ף | `p` / `f` | forte / lene | *letter* final pe | 05E3
-`Y`  | צ | `ṣ` | | *letter* tsadi | 05E6
+`P`  | פ | `pp` `p` / `f` | forte / lene / normal | *letter* pe | 05E4
+`p`  | ף | `p` / `f` | forte / normal | *letter* final pe | 05E3
+`Y`  | צ | `ṣṣ` / `ṣ` | forte / normal | *letter* tsadi | 05E6
 `y`  | ץ | `ṣ` | | *letter* final tsadi | 05E5
-`Q`  | ק | `q` | | *letter* qof | 05E7
-`R`  | ר | `r` | | *letter* resh | 05E8
+`Q`  | ק | `qq` / `q` | forte / normal | *letter* qof | 05E7
+`R`  | ר | `rr` / `r` | forte / normal | *letter* resh | 05E8
 `#`  | ש |  | | *letter* shin | 05E9
-`C`  | שׁ | `š` | | *letter* shin with shin dot | FB2A
-`F`  | שׂ | `ś` | | *letter* shin with sin dot | FB2B
-`T`  | ת | `t` / `ṯ` | forte / lene | *letter* tav | 05EA
+`C`  | שׁ | `šš` / `š` | forte / normal | *letter* shin with shin dot | FB2A
+`F`  | שׂ | `śś` / `ś` | forte / normal | *letter* shin with sin dot | FB2B
+`T`  | ת | `tt` `t` / `ṯ` | forte / lene / normal | *letter* tav | 05EA
 
 # Vowels/Points/Marks
 
