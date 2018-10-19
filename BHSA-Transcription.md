@@ -57,11 +57,11 @@ transcription | unicode | glyph | phonetic | remarks | name
 `.c` | 05C1 |  ׁ |  | | *point* shin dot
 `.f` | 05C2 |  ׂ |  | | *point* sin dot
 `,`  | 05BF |  ֿ |  | | *point* rafe
-`35` | 05BD |  ֽ |  | | *point* meteg
-`75` | 05BD |  ֽ |  | | *point* meteg
-`95` | 05BD |  ֽ |  | | *point* meteg
-`52` | 05C4 |  ׄ |  | | *mark* upper dot
-`53` | 05C5 |  ׅ |  | | *mark* lower dot
+`35` | 05BD |  ֽ | `ˈ` | | *point* meteg
+`75` | 05BD |  ֽ | `ˈ` | | *point* meteg
+`95` | 05BD |  ֽ | `ˈ` | | *point* meteg
+`52` | 05C4 |  ׄ | `ˈ` | | *mark* upper dot
+`53` | 05C5 |  ׅ | `ˈ` | | *mark* lower dot
 `*`  | 05AF |  ֯ |  | | *mark* masora circle
 
 # Punctuation
