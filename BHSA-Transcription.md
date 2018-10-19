@@ -47,7 +47,7 @@ transcription | unicode | glyph | phonetic | remarks | name
 `I`  | 05B4 |  ִ | `î` / `i` | with following `י` / alone | *point* hiriq
 `O`  | 05B9 |  ֹ | `ô` / `ō` | with following `ו` / alone | *point* holam
 `U`  | 05BB |  ֻ | `u` | | *point* qubuts
-`:`  | 05B0 |  ְ |  | | *point* sheva
+`:`  | 05B0 |  ְ | `ᵊ` | left out if silent | *point* sheva
 
 # Points/Marks
 
