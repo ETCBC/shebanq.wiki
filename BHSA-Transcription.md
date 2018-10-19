@@ -39,7 +39,7 @@ transcription | unicode | glyph | phonetic | remarks | name
 ---|---|---|---|---|---
 `A`  | 05B7 |  ַ | `a` (`ₐ`) | (*furtive*) | *point* patah
 `:A` | 05B2 |  ֲ | `ᵃ` | | *point* hataf patah
-`@`  | 05B8 |  ָ | `ā` / `` | gadol / qatan | *point* qamats
+`@`  | 05B8 |  ָ | `ā` / `o` | gadol / qatan | *point* qamats
 `:@` | 05B3 |  ֳ | `ᵒ` | | *point* hataf qamats
 `E`  | 05B6 |  ֶ | `e` (`eʸ`) | (with following `י`) | *point* segol
 `:E` | 05B1 |  ֱ | `ᵉ` | | *point* hataf segol
