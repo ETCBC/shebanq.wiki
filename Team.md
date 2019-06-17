@@ -2,7 +2,7 @@
 Photo | Name | About
 ---|---|---
  | Workers of the eleventh hour |
-![i](People/WidoVanPeursen.png) | [**Wido van Peursen**](mailto:w.t.van.peursen@vu.nl) | open scientist of the [ETCBC](http://www.godgeleerdheid.vu.nl/en/index.asp) and initiator of SHEBANQ
+![i](People/WidoVanPeursen.png) | [**Wido van Peursen**](mailto:w.t.van.peursen@vu.nl) | open scientist of the [ETCBC](http://www.etcbc.nl) and initiator of SHEBANQ
 ![i](People/MartijnNaaijer.png) | [**Martijn Naaijer**](mailto:m.naaijer@vu.nl) | [ETCBC](http://www.etcbc.nl) Teaches data science with SHEBANQ and R
 ![i](People/CodyKingham.png) | [**Cody Kingham**](mailto:codykingham@icloud.com) | [ETCBC](http://www.etcbc.nl) Actually reads all the algorithms
 ![i](People/ChristiaanErwich.png) | [**Christiaan Erwich**](mailto:christiaan.erwich@gmail.com) | [ETCBC](http://www.etcbc.nl) Networking participant
