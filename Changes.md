@@ -1,6 +1,12 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2019-06-17
+* When editing queries, you are warned for versions `4` and `4b`, they are obsolete.
+* You are also warned for version `c`, because it is subject to change,
+  so publishing from it is not recommended.
+* There are hints to guide you from verison `4,4b` to `2017`.
+
 # 2018-09-27
 * Left-to-right in verse numbers was not applied. Now it is.
 * SHEBANQ contained a fix to adjust spacing between Hebrew letters in Chrome.
