@@ -1,6 +1,16 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2020-03-10
+* When a user exports data from SHEBANQ to CSV, his/her name is used in the name of the
+  downloaded file. If the name contains non-ascii characters, an error resulted.
+  Now the offending characters are replaced by a `?`.
+
+# 2020-01-17
+* After a minor fix SHEBANQ was out of order, because I had done a half-heearted upgrade
+  from Python2 to Python3 in Web2py.
+  That has been fixed.
+
 # 2019-06-17
 * When editing queries, you are warned for versions `4` and `4b`, they are obsolete.
 * You are also warned for version `c`, because it is subject to change,
