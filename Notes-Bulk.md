@@ -59,7 +59,7 @@ One of the versions that is available in SHEBANQ, such as `4b` or `2017` or `c`.
 ### clause atom
 The clause atom acts as an anchor in the text to position the note.
 The clause atom numbers can be found in SHEBANQ in [data view](Data-View).
-In [text-fabric](https://github.com/Dans-labs/text-fabric/wiki) you have to
+In [text-fabric](https://github.com/annotation/text-fabric) you have to
 use the `number` feature:
 
 ```python

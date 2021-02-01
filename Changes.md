@@ -71,7 +71,7 @@ or to refresh your browser after having loaded the SHEBANQ site!**
   We have fixed this by generating an enumeration type for every feature with
   a limited number of name-like  values.
   See also the
-  [text-fabric-wiki](https://github.com/Dans-labs/text-fabric/wiki/News).
+  [text-fabric-wiki](https://annotation.github.io/text-fabric/tf/about/releasesold.html#310).
 
 # 2017-10-14
 * New logos
@@ -113,7 +113,7 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 
   The **etcbc4c** data is not (yet) available in SHEBANQ, 
   only in 
-  [Text-Fabric](https://GitHub.com/Dans-labs/text-fabric/wiki) format,
+  [Text-Fabric](https://github.com/annotation/text-fabric) format,
   the successor of LAF-Fabric.
   LAF-Fabric stays around in order to run legacy notebooks.
   It is recommended to use **Text-Fabric** for new work.

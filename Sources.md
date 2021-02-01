@@ -54,7 +54,7 @@ Phonetic transcription of Biblical Hebrew.
 Tools
 =====
 
-[Text-Fabric](https://github.com/Dans-labs/text-fabric)
+[Text-Fabric](https://github.com/annotation/text-fabric)
 -------------------------------------------------------
 
 has been used to do the data preparation. It can also be used by researchers.

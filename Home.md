@@ -95,7 +95,7 @@ You can modify that version of your query and publish it separately from earlier
 
 # Expert: engage in data analysis and disseminate your results
 You can generate notes sets by means of software, possibly aided by 
-[text-fabric](https://github.com/Dans-labs/text-fabric/wiki)
+[text-fabric](https://github.com/annotation/text-fabric)
 and
 [bulk upload](https://shebanq.ancient-data.org/hebrew/notes)
 them to SHEBANQ.
