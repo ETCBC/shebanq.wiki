@@ -29,7 +29,7 @@ to enclose transcriptions in back quotes, like
 `HIB.@45R:>@92M`
 ```
 
-which will also improve readability greatly.
+which will also improve readability greatly `HIB.@45R:>@92M`, see?
 
 **Hint 2: special effects**
 
