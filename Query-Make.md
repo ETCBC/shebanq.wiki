@@ -35,8 +35,26 @@ write a concise, clear and well-formatted description.
 [Markdown](https://guides.github.com/features/mastering-markdown/#syntax)
 is supported.
 You can also copy and paste Hebrew text from SHEBANQ here.
-See [advanced](Advanced-Markdown) for some special effects that you have at your disposal
-in SHEBANQ Markdown fields.
+
+**Hint 1: special characters**
+
+The characters `<` and stuff that follows it till the next `>` tends to disappear
+when markdown text is rendered.
+The clumsy remedy is to type `&lt;` and `&gt;` instead and also `&amp;` for `&`.
+These characters are rather common in Hebrew transcription, so an easier way is
+to enclose transcriptions in back quotes, like
+
+```
+`HIB.@45R:>@92M`
+```
+
+which will also improve readability greatly.
+
+**Hint 2: special effects**
+
+In SHEBANQ we have implemented some additions in order to link easily to
+passages, words, and queries within SHEBANQ.
+See [advanced](Advanced-Markdown).
 
 ![x6](Shots/Query-Make6.png)
 
