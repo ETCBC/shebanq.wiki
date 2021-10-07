@@ -5,6 +5,7 @@ All about [SHEBANQ](https://shebanq.ancient-data.org):
 * [Sources](Sources)
 * [Quick start](#quick-start)
 * [How to use SHEBANQ](#how-to-work-with-shebanq)
+* [Technical documentation](#technical-documentation)
 
 # Quick start
 **We rely on your curiosity and urge to click on everything
@@ -132,3 +133,8 @@ without any requirement.
 Moreover, the data on which all is based, is Open Access and can be obtained from 
 [GitHub or DANS or Zenodo](#Sources).
 The license to use the *data* is such that nothing stands in your way, as long as you stay non-commercial.
+
+# Technical documentation
+
+If you are in the position to install, maintain, or develop SHEBANQ, 
+consult the [techdocs](https://etcbc.github.io/shebanq).
