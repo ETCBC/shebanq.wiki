@@ -1,10 +1,14 @@
 [![shebanq](Images/shebanq.png)](https://shebanq.ancient-data.org)
 
-All about [SHEBANQ](https://shebanq.ancient-data.org): 
+# Use SHEBANQ
+
+Below you can do a *quick start* with
+[SHEBANQ](https://shebanq.ancient-data.org).
+In case you want to know about the who, what, and how,
+follow these links:
+
 * [Team](Team)
 * [Sources](Sources)
-* [Quick start](#quick-start)
-* [How to use SHEBANQ](#how-to-work-with-shebanq)
 * [Technical documentation](https://etcbc.github.io/shebanq)
 
 # Quick start
