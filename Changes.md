@@ -905,8 +905,7 @@ SHEBANQ goes live, but it is a demonstrator, with open issues.
 Currently we are aware of:
   * The query engine might cause exceptions that are not yet handled
   * The rendering of the spacing between words is not completely correct, at least in Chrome.
-    We have tried
-    [very hard]()
+    We have tried, *very hard*,
     to work around the issues, so that you can enjoy the otherwise beautiful typography even on your iPad.
     N.B.: to our great pleasure we obeserved that as of Safari 7.1 on OSX 10.9.5
     there is no need for a work-around any more.

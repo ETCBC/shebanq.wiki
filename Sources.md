@@ -27,8 +27,8 @@ since 40 years.
 The data is provided in several versions and formats. In this repo we have the
 following versions:
 
-*   **2021** - 2021 (coming soon)
-*   **c** - identical to 2017 but with a few updates, will be discontinued
+*   **2021** - 2021
+*   **c** - identical to 2017 but with a few updates, started as a moving version, is now frozen
 *   **2017** - 2017
 *   **2016** - 2016 (not in SHEBANQ, also known as 4c)
 *   **4b** - 2015

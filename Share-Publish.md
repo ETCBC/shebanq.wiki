@@ -3,9 +3,6 @@ The things you create in SHEBANQ, queries and notes, you can share and publish.
 When you share, other people can see what you have shared, and link to it.
 
 When you publish, likewise, but you will not be able to modify the things you have published.
-And you can not publish things that are inherently changeable.
-
-So: you cannot publish queries and annotations on the continuous version `c`.
 
 A query has hard part and soft parts. The soft parts of a query is its description.
 You can still modify the description after publishing.

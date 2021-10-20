@@ -53,7 +53,7 @@ The first line contains the name of the columns, exactly as follows:
 every following line should have exactly the same number of fields.
 
 ### version
-One of the versions that is available in SHEBANQ, such as `4b` or `2017` or `c`.
+One of the versions that is available in SHEBANQ, such as `4b` or `2017` or `2021`.
 
 ### book chapter verse
 * *book* should be one of the bible book names, according to the latin name of the book, you can
