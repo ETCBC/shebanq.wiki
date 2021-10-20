@@ -6,6 +6,11 @@ You can upload big note sets in bulk.
 
 Mail the [admin](mailto:shebanq@ancient-data.org) for a request to become member of that group.
 
+**For admins**:
+see the
+[techdocs](https://etcbc.github.io/shebanq/deploy/server/#make-somebody-a-bulk-uploader)
+to add a user as a bulk uploader.
+
 # Specifications
 The notes you want to upload must be stored in a CSV file with the following specifications.
 

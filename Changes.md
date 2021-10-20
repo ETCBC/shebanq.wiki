@@ -1,6 +1,22 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2021-10-20
+* SHEBANQ is updated:
+  
+  * new ETCBC data version `2021`
+  * new Emdros version 3.7.3
+  * new Wep2py version 2.21.1
+  * new Python version 3.6.8
+  * lots of [technical documentation](https://etcbc.github.io/shebanq/)
+  * installation and maintenance scripts for server and local computer
+  * refactored code (dozens of mudules in Python, Javascript, CSS instead of 
+    a few big files)
+  * improved logistics: an index between queries and chapters: releated queries
+    can now be found more easily
+  * various subtle bug fixes
+  * a functional test framework with Selenium and pytest
+
 # 2020-03-10
 * When a user exports data from SHEBANQ to CSV, his/her name is used in the name of the
   downloaded file. If the name contains non-ascii characters, an error resulted.
