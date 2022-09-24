@@ -23,7 +23,7 @@ or to refresh your browser after having loaded the SHEBANQ site!**
   Now the offending characters are replaced by a `?`.
 
 # 2020-01-17
-* After a minor fix SHEBANQ was out of order, because I had done a half-heearted upgrade
+* After a minor fix SHEBANQ was out of order, because I had done a half-hearted upgrade
   from Python2 to Python3 in Web2py.
   That has been fixed.
 
@@ -31,7 +31,7 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 * When editing queries, you are warned for versions `4` and `4b`, they are obsolete.
 * You are also warned for version `c`, because it is subject to change,
   so publishing from it is not recommended.
-* There are hints to guide you from verison `4,4b` to `2017`.
+* There are hints to guide you from version `4,4b` to `2017`.
 
 # 2018-09-27
 * Left-to-right in verse numbers was not applied. Now it is.
