@@ -15,5 +15,6 @@ Photo | Name | About
 ![i](People/EepTalstra.png) | [**Eep Talstra**](mailto:eep@wi.th.vu.nl) | founder of [ETCBC](http://www.godgeleerdheid.vu.nl/en/index.asp), still computing (Pascal): participant data in the making
 ![i](People/ConstantijnSikkel.png) | [**Constantijn Sikkel**](mailto:const@wi.th.vu.nl) | data designer for [ETCBC](http://www.godgeleerdheid.vu.nl/en/index.asp), inventor of efficient data creation work flows
 ![i](People/UlrikPetersen.png) | [**Ulrik Sandborg-Petersen**](mailto:ulrikp@emergence.dk) | creator of [Emdros](http://emdros.org), without it, SHEBANQ would not exist!
+![i](People/DawaIshaku-Dirk.png) | Dawa Ishaku, september 2022, at the ETCBC | Author of more than [300 queries](https://shebanq.ancient-data.org/hebrew/query?id=4825)!
 
 Admin contact: [shebanq@ancient-data.org](mailto:shebanq@ancient-data.org).
