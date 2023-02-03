@@ -135,5 +135,5 @@ without any requirement.
 ![PD](Images/cc_by_nc.png)
 
 Moreover, the data on which all is based, is Open Access and can be obtained from 
-[GitHub or DANS or Zenodo](#Sources).
+[GitHub or DANS or Zenodo](Sources).
 The license to use the *data* is such that nothing stands in your way, as long as you stay non-commercial.
