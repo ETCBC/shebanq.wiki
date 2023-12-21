@@ -1,6 +1,19 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2023-12-21
+
+* SHEBANQ to be migrated from
+  [DANS](https://dans.knaw.nl/en/)
+  to
+  [KNAW-HuC](https://di.huc.knaw.nl/home-en.html)
+
+  Under the hood that means going from a virtual SE-Linux Server managed by DANS on KNAW-I&I infrastructure
+  to a pod in a deployment in a Kubernetes cluster managed and hosted by the Digital Infrastructure department
+  of the KNAW Humanities Cluster.
+
+  Apart from this and a few logos, and the dropping of the Twitter feed on the home page, nothing is meant to change.
+
 # 2021-10-20
 * SHEBANQ is updated:
   
