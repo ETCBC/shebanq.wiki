@@ -1,5 +1,9 @@
 [![shebanq](Images/shebanq.png)](https://shebanq.ancient-data.org)
 
+# Note: on 2023-12-21 we migrate SHEBANQ from DANS to KNAW-HuC. This will involve a bit of downtime
+while we move the data of SHEBANQ from one database location to another.
+It might also take some time before your browser follows the path to the new SHEBANQ.
+
 # Use SHEBANQ
 
 Below you can do a *quick start* with
