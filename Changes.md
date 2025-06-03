@@ -9,6 +9,9 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 
   ![ip](Images/ip.png)
 
+  But also read this before you accuse me of antisemitism:
+  [Martin Buber and Palestina](https://www.tikkun.org/the-ploughshare-without-fear-remembering-martin-buber-1878-1965/)
+
 # 2025-05-28
 
 * SHEBANQ migrated from one k8s cluster to another.
