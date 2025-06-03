@@ -1,6 +1,18 @@
 **After an update it might be necessary to delete browser data for SHEBANQ
 or to refresh your browser after having loaded the SHEBANQ site!**
 
+# 2025-06-03
+
+* SHEBANQ runs now on ubuntu 24.04, with Python 3.12 and Emdros 3.9.0
+* The genocidal violence committed by Israel is intolerable, it interferes with
+  my love of the Hebrew language. Hence:
+
+  ![ip](Images/ip.png)
+
+# 2025-05-28
+
+* SHEBANQ migrated from one k8s cluster to another.
+
 # 2023-12-21
 
 * SHEBANQ to be migrated from
