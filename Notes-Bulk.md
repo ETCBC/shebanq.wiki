@@ -4,7 +4,8 @@ You can upload big note sets in bulk.
 
 **Only if you are logged in and member of the bulk-uploader group**.
 
-Mail the [admin](mailto:shebanq@ancient-data.org) for a request to become member of that group.
+Mail the [admin](mailto:w.t.van.peursen@vu.nl) for a request to become member
+of that group.
 
 **For admins**:
 see the

@@ -136,11 +136,3 @@ The method `text()` is a fairly low level function.
 It can also be used for retrieving result lists of verses, for queries or lexemes.
 In these cases `mr=r`. But you will not see this, because the methods `query()` and `word()`
 take care of this. These methods call `text()` with suitable parameters.
-
-# Contact
-
-Interested in integrating data from SHEBANQ in your application or website but seeing no verb that suits you?
-Having issues?
-Please contact me, I'm willing to extend the API or to have a look.
-
-[shebanq@ancient-data.org](mailto:shebanq@ancient-data.org).

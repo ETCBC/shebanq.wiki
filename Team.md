@@ -18,4 +18,4 @@ Photo | Name | About
  | Ongoing (key) users |
 ![i](People/DawaIshaku-Dirk.png) | Dawa Ishaku, september 2022, at the ETCBC | Author of more than [300 queries](https://shebanq.ancient-data.org/hebrew/query?id=4825)!
 
-Admin contact: [shebanq@ancient-data.org](mailto:shebanq@ancient-data.org).
+Admin contact: [w.t.van.peursen@vu.nl](mailto:w.t.van.peursen@vu.nl).

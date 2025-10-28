@@ -554,7 +554,7 @@ A minor update of the SHEBANQ website with:
   well-formatted CSV file and upload this file into SHEBANQ.
   See the [ntn-loca]() note set as an example.
   This feature can only be used if you have been approved as an uploader
-  (contact [shebanq@ancient-data.org](mailto:SHEBANQ@ancient-data.org)).
+  (contact [w.t.van.peursen@vu.nl](mailto:w.t.van.peursen@vu.nl)).
 * Small fixes and optimizations
   These have to do with the manual note machinery. 
   It had to be adapted slightly to support bulk uploads of notes.

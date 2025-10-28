@@ -120,7 +120,7 @@ Have a look at our [API](https://shebanq.ancient-data.org/restapi)
 [SHEBANQ Team](Team)
 ====================
 
-Admin contact: <mailto:shebanq@ancient-data.org>.
+Admin contact: <mailto:w.t.van.peursen@vu.nl>.
 
 Project
 =======
