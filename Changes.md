@@ -4,13 +4,6 @@ or to refresh your browser after having loaded the SHEBANQ site!**
 # 2025-06-03
 
 * SHEBANQ runs now on ubuntu 24.04, with Python 3.12 and Emdros 3.9.0
-* The genocidal violence committed by Israel is intolerable, it interferes with
-  my love of the Hebrew language. Hence:
-
-  ![ip](Images/ip.png)
-
-  But also read this before you accuse me of antisemitism:
-  [Martin Buber and Palestina](https://www.tikkun.org/the-ploughshare-without-fear-remembering-martin-buber-1878-1965/)
 
 # 2025-05-28
 

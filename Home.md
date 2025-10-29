@@ -137,3 +137,7 @@ without any requirement.
 Moreover, the data on which all is based, is Open Access and can be obtained from 
 [GitHub or DANS or Zenodo](Sources).
 The license to use the *data* is such that nothing stands in your way, as long as you stay non-commercial.
+
+# Contact
+
+[Prof. Dr. W.T. (Willem) van Peursen](mailto:w.t.van.peursen@vu.nl)

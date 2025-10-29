@@ -149,7 +149,6 @@ of the texts and data in SHEBANQ.
 References
 ==========
 
-*   [Martin Buber and Palestina](https://www.tikkun.org/the-ploughshare-without-fear-remembering-martin-buber-1878-1965/)
 *   [Coding the Hebrew Bible](https://doi.org/10.1163/24523666-01000011)
 *   The Hebrew Bible as Data: Laboratory - Sharing - Experiences. Positioning of
     SHEBANQ, history, ideas and more references.
