@@ -1,4 +1,4 @@
-[Future of SHEBANQ](important-notice-on-the-future-of-SHEBANQ)
+[Future of SHEBANQ](important-notice-about-the-future-of-SHEBANQ)
 
 ### About ###
 
